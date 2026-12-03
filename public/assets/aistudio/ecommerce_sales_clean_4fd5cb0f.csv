@@ -1,0 +1,975 @@
+Order_ID,Order_Date,Customer_ID,Region,Category,Product,Quantity,Unit_Price,Discount,Payment_Method,Revenue,Month
+ORD10001,2025-01-01,CUST0040,North,Home & Kitchen,Steel Water Bottle,4,399.0,0.0,Net Banking,1596.0,2025-01
+ORD10002,2025-01-01,CUST0010,North,Home & Kitchen,Non-stick Frying Pan,3,899.0,0.0,Debit Card,2697.0,2025-01
+ORD10003,2025-01-01,CUST0240,West,Electronics,Bluetooth Speaker,1,1999.0,0.0,UPI,1999.0,2025-01
+ORD10004,2025-01-01,CUST0340,North,Electronics,USB-C Charger,2,599.0,0.1,UPI,1078.2,2025-01
+ORD10005,2025-01-02,CUST0305,North,Electronics,Power Bank 10000mAh,5,899.0,0.05,UPI,4270.25,2025-01
+ORD10006,2025-01-03,CUST0117,West,Fashion,Running Shoes,2,1899.0,0.05,UPI,3608.1,2025-01
+ORD10007,2025-01-03,CUST0142,West,Books,Novel (Paperback),1,299.0,0.0,UPI,299.0,2025-01
+ORD10008,2025-01-03,CUST0147,South,Fashion,Running Shoes,2,1899.0,0.15,Cash on Delivery,3228.3,2025-01
+ORD10009,2025-01-03,CUST0315,South,Electronics,Bluetooth Speaker,1,1999.0,0.15,UPI,1699.15,2025-01
+ORD10010,2025-01-04,CUST0133,North,Fashion,Leather Wallet,5,699.0,0.1,UPI,3145.5,2025-01
+ORD10011,2025-01-04,CUST0348,West,Home & Kitchen,Mixer Grinder,2,2799.0,0.0,UPI,5598.0,2025-01
+ORD10012,2025-01-04,CUST0381,West,Books,Novel (Paperback),2,299.0,0.05,Cash on Delivery,568.1,2025-01
+ORD10013,2025-01-05,CUST0110,East,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.2,UPI,1438.4,2025-01
+ORD10014,2025-01-05,CUST0038,East,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.0,Cash on Delivery,1798.0,2025-01
+ORD10015,2025-01-05,CUST0069,East,Electronics,Wireless Earbuds,2,1499.0,0.0,Cash on Delivery,2998.0,2025-01
+ORD10016,2025-01-06,CUST0137,North,Home & Kitchen,Steel Water Bottle,4,399.0,0.15,Net Banking,1356.6,2025-01
+ORD10017,2025-01-06,CUST0055,West,Books,Novel (Paperback),2,299.0,0.0,Debit Card,598.0,2025-01
+ORD10018,2025-01-06,CUST0391,South,Fashion,Leather Wallet,3,699.0,0.1,UPI,1887.3,2025-01
+ORD10019,2025-01-06,CUST0332,North,Electronics,Power Bank 10000mAh,1,899.0,0.0,Credit Card,899.0,2025-01
+ORD10020,2025-01-07,CUST0306,East,Sports & Fitness,Skipping Rope,4,199.0,0.0,Debit Card,796.0,2025-01
+ORD10021,2025-01-07,CUST0383,North,Fashion,Men's Cotton T-Shirt,4,499.0,0.1,Credit Card,1796.4,2025-01
+ORD10022,2025-01-08,CUST0236,West,Beauty & Personal Care,Perfume,2,899.0,0.15,UPI,1528.3,2025-01
+ORD10023,2025-01-08,CUST0230,North,Fashion,Denim Jeans,1,1299.0,0.2,Debit Card,1039.2,2025-01
+ORD10024,2025-01-09,CUST0330,West,Beauty & Personal Care,Perfume,1,899.0,0.0,Cash on Delivery,899.0,2025-01
+ORD10025,2025-01-10,CUST0142,East,Books,Children's Story Book,2,199.0,0.0,Debit Card,398.0,2025-01
+ORD10026,2025-01-10,CUST0156,South,Beauty & Personal Care,Trimmer,1,1499.0,0.1,Credit Card,1349.1,2025-01
+ORD10027,2025-01-10,CUST0074,North,Fashion,Men's Cotton T-Shirt,3,499.0,0.0,UPI,1497.0,2025-01
+ORD10028,2025-01-10,CUST0120,South,Electronics,Smart Watch,1,2999.0,0.1,UPI,2699.1,2025-01
+ORD10029,2025-01-11,CUST0166,West,Fashion,Women's Kurti,2,799.0,0.0,UPI,1598.0,2025-01
+ORD10030,2025-01-11,CUST0404,South,Sports & Fitness,Skipping Rope,2,199.0,0.0,Credit Card,398.0,2025-01
+ORD10031,2025-01-11,CUST0193,West,Fashion,Running Shoes,3,1899.0,0.05,Credit Card,5412.15,2025-01
+ORD10032,2025-01-12,CUST0046,South,Books,Novel (Paperback),2,299.0,0.1,Cash on Delivery,538.2,2025-01
+ORD10033,2025-01-12,CUST0052,East,Electronics,Wireless Earbuds,1,1499.0,0.15,UPI,1274.15,2025-01
+ORD10034,2025-01-13,CUST0089,East,Electronics,Smart Watch,3,2999.0,0.1,Cash on Delivery,8097.3,2025-01
+ORD10035,2025-01-13,CUST0154,West,Electronics,Smart Watch,1,2999.0,0.2,Net Banking,2399.2,2025-01
+ORD10036,2025-01-13,CUST0395,North,Home & Kitchen,Storage Containers,1,549.0,0.0,Debit Card,549.0,2025-01
+ORD10037,2025-01-14,CUST0191,South,Fashion,Denim Jeans,2,1299.0,0.0,Net Banking,2598.0,2025-01
+ORD10038,2025-01-14,CUST0082,West,Electronics,USB-C Charger,3,599.0,0.0,Debit Card,1797.0,2025-01
+ORD10039,2025-01-14,CUST0111,West,Fashion,Running Shoes,1,1899.0,0.0,UPI,1899.0,2025-01
+ORD10040,2025-01-14,CUST0341,North,Electronics,Power Bank 10000mAh,2,899.0,0.1,UPI,1618.2,2025-01
+ORD10041,2025-01-14,CUST0082,East,Electronics,Bluetooth Speaker,2,1999.0,0.05,UPI,3798.1,2025-01
+ORD10042,2025-01-15,CUST0014,South,Books,Python Programming Guide,1,599.0,0.0,UPI,599.0,2025-01
+ORD10043,2025-01-15,CUST0144,East,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.05,Credit Card,854.05,2025-01
+ORD10044,2025-01-15,CUST0379,North,Beauty & Personal Care,Moisturiser,1,349.0,0.1,Net Banking,314.1,2025-01
+ORD10045,2025-01-15,CUST0385,North,Home & Kitchen,Mixer Grinder,2,2799.0,0.15,Credit Card,4758.3,2025-01
+ORD10046,2025-01-15,CUST0105,South,Electronics,USB-C Charger,1,599.0,0.0,Credit Card,599.0,2025-01
+ORD10047,2025-01-16,CUST0069,West,Books,Novel (Paperback),2,299.0,0.05,Cash on Delivery,568.1,2025-01
+ORD10048,2025-01-17,CUST0274,East,Beauty & Personal Care,Perfume,1,899.0,0.2,UPI,719.2,2025-01
+ORD10049,2025-01-18,CUST0035,East,Beauty & Personal Care,Face Wash,5,249.0,0.1,Cash on Delivery,1120.5,2025-01
+ORD10050,2025-01-18,CUST0003,East,Beauty & Personal Care,Perfume,1,899.0,0.2,Net Banking,719.2,2025-01
+ORD10051,2025-01-19,CUST0260,West,Fashion,Running Shoes,1,1899.0,0.05,UPI,1804.05,2025-01
+ORD10052,2025-01-19,CUST0100,West,Home & Kitchen,Storage Containers,3,549.0,0.2,UPI,1317.6,2025-01
+ORD10053,2025-01-19,CUST0061,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.1,Debit Card,809.1,2025-01
+ORD10054,2025-01-19,CUST0315,South,Books,Novel (Paperback),1,299.0,0.05,Debit Card,284.05,2025-01
+ORD10055,2025-01-20,CUST0232,South,Home & Kitchen,Steel Water Bottle,1,399.0,0.0,UPI,399.0,2025-01
+ORD10056,2025-01-20,CUST0144,South,Sports & Fitness,Yoga Mat,1,699.0,0.1,Credit Card,629.1,2025-01
+ORD10057,2025-01-21,CUST0059,West,Books,Data Science Handbook,1,799.0,0.2,Cash on Delivery,639.2,2025-01
+ORD10058,2025-01-22,CUST0103,South,Home & Kitchen,Bedsheet Set,1,999.0,0.0,Cash on Delivery,999.0,2025-01
+ORD10059,2025-01-23,CUST0171,South,Home & Kitchen,Mixer Grinder,2,2799.0,0.05,Credit Card,5318.1,2025-01
+ORD10060,2025-01-24,CUST0315,North,Electronics,USB-C Charger,1,599.0,0.0,Net Banking,599.0,2025-01
+ORD10061,2025-01-24,CUST0025,East,Electronics,USB-C Charger,2,599.0,0.0,Cash on Delivery,1198.0,2025-01
+ORD10062,2025-01-24,CUST0328,West,Electronics,Wireless Earbuds,5,1499.0,0.1,Net Banking,6745.5,2025-01
+ORD10063,2025-01-25,CUST0414,West,Fashion,Leather Wallet,2,699.0,0.15,UPI,1188.3,2025-01
+ORD10064,2025-01-25,CUST0233,South,Fashion,Running Shoes,1,1899.0,0.2,UPI,1519.2,2025-01
+ORD10065,2025-01-26,CUST0202,South,Home & Kitchen,Storage Containers,4,549.0,0.1,Credit Card,1976.4,2025-01
+ORD10066,2025-01-27,CUST0018,North,Sports & Fitness,Skipping Rope,1,199.0,0.0,UPI,199.0,2025-01
+ORD10067,2025-02-01,CUST0030,North,Electronics,Bluetooth Speaker,1,1999.0,0.0,Net Banking,1999.0,2025-02
+ORD10068,2025-02-01,CUST0324,North,Fashion,Denim Jeans,2,1299.0,0.2,UPI,2078.4,2025-02
+ORD10069,2025-02-02,CUST0044,South,Home & Kitchen,Storage Containers,1,549.0,0.05,Credit Card,521.55,2025-02
+ORD10071,2025-02-03,CUST0015,North,Books,Exam Preparation Book,1,449.0,0.0,Cash on Delivery,449.0,2025-02
+ORD10072,2025-02-03,CUST0233,North,Home & Kitchen,Steel Water Bottle,5,399.0,0.15,Debit Card,1695.75,2025-02
+ORD10073,2025-02-04,CUST0320,North,Fashion,Running Shoes,4,1899.0,0.2,UPI,6076.8,2025-02
+ORD10074,2025-02-04,CUST0225,North,Home & Kitchen,Storage Containers,1,549.0,0.1,Cash on Delivery,494.1,2025-02
+ORD10075,2025-02-05,CUST0342,North,Electronics,USB-C Charger,1,599.0,0.0,Debit Card,599.0,2025-02
+ORD10076,2025-02-06,CUST0179,West,Beauty & Personal Care,Perfume,5,899.0,0.0,UPI,4495.0,2025-02
+ORD10077,2025-02-07,CUST0227,North,Books,Exam Preparation Book,4,449.0,0.15,Credit Card,1526.6,2025-02
+ORD10078,2025-02-08,CUST0217,South,Electronics,Wireless Earbuds,3,1499.0,0.1,Credit Card,4047.3,2025-02
+ORD10079,2025-02-08,CUST0194,South,Sports & Fitness,Yoga Mat,2,699.0,0.2,UPI,1118.4,2025-02
+ORD10080,2025-02-09,CUST0175,West,Beauty & Personal Care,Moisturiser,3,349.0,0.1,Debit Card,942.3,2025-02
+ORD10081,2025-02-10,CUST0128,South,Beauty & Personal Care,Perfume,3,899.0,0.1,UPI,2427.3,2025-02
+ORD10082,2025-02-10,CUST0408,South,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.0,UPI,1798.0,2025-02
+ORD10083,2025-02-11,CUST0136,North,Electronics,Wireless Earbuds,4,1499.0,0.0,Cash on Delivery,5996.0,2025-02
+ORD10084,2025-02-11,CUST0350,North,Sports & Fitness,Yoga Mat,1,699.0,0.05,Credit Card,664.05,2025-02
+ORD10085,2025-02-11,CUST0326,North,Books,Children's Story Book,3,199.0,0.0,Net Banking,597.0,2025-02
+ORD10086,2025-02-12,CUST0345,South,Books,Exam Preparation Book,5,449.0,0.05,Credit Card,2132.75,2025-02
+ORD10087,2025-02-12,CUST0024,South,Books,Novel (Paperback),1,299.0,0.0,Debit Card,299.0,2025-02
+ORD10088,2025-02-12,CUST0033,West,Fashion,Women's Kurti,2,799.0,0.0,UPI,1598.0,2025-02
+ORD10089,2025-02-12,CUST0007,South,Electronics,Wireless Earbuds,4,1499.0,0.0,UPI,5996.0,2025-02
+ORD10090,2025-02-12,CUST0116,South,Electronics,USB-C Charger,1,599.0,0.1,Credit Card,539.1,2025-02
+ORD10091,2025-02-12,CUST0030,West,Electronics,Bluetooth Speaker,1,1999.0,0.05,UPI,1899.05,2025-02
+ORD10092,2025-02-13,CUST0237,West,Beauty & Personal Care,Perfume,2,899.0,0.15,Debit Card,1528.3,2025-02
+ORD10093,2025-02-13,CUST0263,South,Electronics,USB-C Charger,3,599.0,0.0,Net Banking,1797.0,2025-02
+ORD10094,2025-02-14,CUST0145,East,Electronics,Power Bank 10000mAh,2,899.0,0.1,Cash on Delivery,1618.2,2025-02
+ORD10095,2025-02-15,CUST0234,West,Fashion,Women's Kurti,1,799.0,0.2,UPI,639.2,2025-02
+ORD10096,2025-02-15,CUST0016,West,Home & Kitchen,Storage Containers,1,549.0,0.15,Debit Card,466.65,2025-02
+ORD10097,2025-02-15,CUST0198,North,Electronics,Bluetooth Speaker,1,1999.0,0.0,Debit Card,1999.0,2025-02
+ORD10098,2025-02-15,CUST0071,East,Electronics,USB-C Charger,5,599.0,0.2,Cash on Delivery,2396.0,2025-02
+ORD10099,2025-02-16,CUST0418,North,Electronics,Bluetooth Speaker,4,1999.0,0.0,UPI,7996.0,2025-02
+ORD10100,2025-02-16,CUST0336,West,Home & Kitchen,Steel Water Bottle,1,399.0,0.0,Credit Card,399.0,2025-02
+ORD10101,2025-02-17,CUST0415,West,Fashion,Men's Cotton T-Shirt,2,499.0,0.0,Net Banking,998.0,2025-02
+ORD10102,2025-02-18,CUST0294,North,Sports & Fitness,Dumbbell Set,4,1599.0,0.05,Net Banking,6076.2,2025-02
+ORD10103,2025-02-18,CUST0222,South,Sports & Fitness,Cricket Bat,1,1299.0,0.1,UPI,1169.1,2025-02
+ORD10104,2025-02-19,CUST0264,South,Electronics,USB-C Charger,3,599.0,0.0,UPI,1797.0,2025-02
+ORD10105,2025-02-19,CUST0335,East,Electronics,Smart Watch,5,2999.0,0.0,UPI,14995.0,2025-02
+ORD10106,2025-02-19,CUST0254,South,Beauty & Personal Care,Perfume,2,899.0,0.1,UPI,1618.2,2025-02
+ORD10107,2025-02-19,CUST0224,South,Beauty & Personal Care,Hair Dryer,2,1199.0,0.15,Credit Card,2038.3,2025-02
+ORD10108,2025-02-19,CUST0069,North,Home & Kitchen,Steel Water Bottle,1,399.0,0.1,Net Banking,359.1,2025-02
+ORD10109,2025-02-20,CUST0040,East,Books,Data Science Handbook,4,799.0,0.0,Cash on Delivery,3196.0,2025-02
+ORD10110,2025-02-20,CUST0357,East,Home & Kitchen,Storage Containers,1,549.0,0.0,UPI,549.0,2025-02
+ORD10111,2025-02-20,CUST0195,West,Sports & Fitness,Football,5,599.0,0.0,UPI,2995.0,2025-02
+ORD10112,2025-02-21,CUST0254,West,Electronics,Bluetooth Speaker,1,1999.0,0.15,Debit Card,1699.15,2025-02
+ORD10113,2025-02-21,CUST0263,West,Fashion,Running Shoes,3,1899.0,0.15,UPI,4842.45,2025-02
+ORD10114,2025-02-21,CUST0206,West,Electronics,Bluetooth Speaker,3,1999.0,0.2,Credit Card,4797.6,2025-02
+ORD10115,2025-02-23,CUST0119,North,Beauty & Personal Care,Moisturiser,5,349.0,0.05,UPI,1657.75,2025-02
+ORD10116,2025-02-23,CUST0212,East,Fashion,Women's Kurti,2,799.0,0.1,UPI,1438.2,2025-02
+ORD10117,2025-02-23,CUST0036,West,Beauty & Personal Care,Face Wash,5,249.0,0.1,Net Banking,1120.5,2025-02
+ORD10118,2025-02-23,CUST0068,South,Beauty & Personal Care,Perfume,2,899.0,0.1,UPI,1618.2,2025-02
+ORD10119,2025-02-24,CUST0264,West,Home & Kitchen,Mixer Grinder,3,2799.0,0.1,UPI,7557.3,2025-02
+ORD10120,2025-02-24,CUST0411,West,Books,Children's Story Book,4,199.0,0.0,Cash on Delivery,796.0,2025-02
+ORD10121,2025-02-24,CUST0026,West,Books,Novel (Paperback),2,299.0,0.2,UPI,478.4,2025-02
+ORD10122,2025-02-24,CUST0225,South,Electronics,USB-C Charger,3,599.0,0.1,Net Banking,1617.3,2025-02
+ORD10123,2025-02-25,CUST0295,East,Fashion,Men's Cotton T-Shirt,2,499.0,0.0,Debit Card,998.0,2025-02
+ORD10124,2025-02-26,CUST0258,South,Books,Python Programming Guide,2,599.0,0.2,Credit Card,958.4,2025-02
+ORD10125,2025-02-26,CUST0099,East,Electronics,Wireless Earbuds,5,1499.0,0.05,Credit Card,7120.25,2025-02
+ORD10126,2025-02-27,CUST0242,North,Books,Exam Preparation Book,1,449.0,0.0,UPI,449.0,2025-02
+ORD10127,2025-02-28,CUST0129,East,Books,Exam Preparation Book,2,449.0,0.15,UPI,763.3,2025-02
+ORD10128,2025-03-01,CUST0280,East,Electronics,Wireless Earbuds,1,1499.0,0.05,Net Banking,1424.05,2025-03
+ORD10129,2025-03-01,CUST0138,East,Fashion,Women's Kurti,3,799.0,0.05,Cash on Delivery,2277.15,2025-03
+ORD10130,2025-03-02,CUST0385,North,Electronics,Smart Watch,1,2999.0,0.0,UPI,2999.0,2025-03
+ORD10131,2025-03-02,CUST0266,North,Home & Kitchen,Bedsheet Set,1,999.0,0.0,Net Banking,999.0,2025-03
+ORD10132,2025-03-02,CUST0409,West,Electronics,Wireless Earbuds,1,1499.0,0.0,Credit Card,1499.0,2025-03
+ORD10133,2025-03-02,CUST0007,South,Fashion,Men's Cotton T-Shirt,5,499.0,0.0,Cash on Delivery,2495.0,2025-03
+ORD10134,2025-03-03,CUST0091,North,Fashion,Leather Wallet,2,699.0,0.2,Credit Card,1118.4,2025-03
+ORD10135,2025-03-03,CUST0075,West,Fashion,Leather Wallet,2,699.0,0.1,Cash on Delivery,1258.2,2025-03
+ORD10136,2025-03-04,CUST0056,East,Home & Kitchen,Storage Containers,1,549.0,0.0,Cash on Delivery,549.0,2025-03
+ORD10137,2025-03-04,CUST0066,West,Home & Kitchen,Mixer Grinder,4,2799.0,0.1,UPI,10076.4,2025-03
+ORD10138,2025-03-04,CUST0285,West,Home & Kitchen,Mixer Grinder,2,2799.0,0.05,Cash on Delivery,5318.1,2025-03
+ORD10139,2025-03-05,CUST0284,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.15,Credit Card,764.15,2025-03
+ORD10140,2025-03-05,CUST0293,North,Books,Python Programming Guide,1,599.0,0.05,Debit Card,569.05,2025-03
+ORD10141,2025-03-05,CUST0054,South,Fashion,Women's Kurti,1,799.0,0.05,Debit Card,759.05,2025-03
+ORD10142,2025-03-05,CUST0237,South,Sports & Fitness,Cricket Bat,1,1299.0,0.05,UPI,1234.05,2025-03
+ORD10143,2025-03-05,CUST0262,Unknown,Fashion,Women's Kurti,1,799.0,0.05,Debit Card,759.05,2025-03
+ORD10144,2025-03-05,CUST0134,South,Electronics,Bluetooth Speaker,2,1999.0,0.1,Credit Card,3598.2,2025-03
+ORD10145,2025-03-06,CUST0268,East,Fashion,Denim Jeans,4,1299.0,0.15,UPI,4416.6,2025-03
+ORD10146,2025-03-06,CUST0384,North,Fashion,Leather Wallet,5,699.0,0.0,UPI,3495.0,2025-03
+ORD10147,2025-03-07,CUST0335,West,Electronics,Wireless Earbuds,1,1499.0,0.05,UPI,1424.05,2025-03
+ORD10148,2025-03-07,CUST0103,North,Electronics,Wireless Earbuds,2,1499.0,0.1,UPI,2698.2,2025-03
+ORD10149,2025-03-08,CUST0311,South,Beauty & Personal Care,Hair Dryer,5,1199.0,0.2,Debit Card,4796.0,2025-03
+ORD10150,2025-03-08,CUST0246,South,Sports & Fitness,Dumbbell Set,1,1599.0,0.1,UPI,1439.1,2025-03
+ORD10151,2025-03-08,CUST0269,East,Sports & Fitness,Skipping Rope,3,199.0,0.0,UPI,597.0,2025-03
+ORD10152,2025-03-09,CUST0257,North,Home & Kitchen,Storage Containers,2,549.0,0.0,Net Banking,1098.0,2025-03
+ORD10153,2025-03-10,CUST0106,West,Fashion,Leather Wallet,1,699.0,0.1,Credit Card,629.1,2025-03
+ORD10154,2025-03-10,CUST0140,East,Fashion,Women's Kurti,3,799.0,0.0,UPI,2397.0,2025-03
+ORD10155,2025-03-11,CUST0107,South,Fashion,Leather Wallet,2,699.0,0.15,UPI,1188.3,2025-03
+ORD10156,2025-03-11,CUST0118,West,Books,Novel (Paperback),1,299.0,0.0,Net Banking,299.0,2025-03
+ORD10157,2025-03-11,CUST0212,North,Fashion,Leather Wallet,5,699.0,0.05,UPI,3320.25,2025-03
+ORD10159,2025-03-12,CUST0271,West,Electronics,Smart Watch,2,2999.0,0.0,Cash on Delivery,5998.0,2025-03
+ORD10160,2025-03-12,CUST0405,North,Home & Kitchen,Mixer Grinder,3,2799.0,0.0,UPI,8397.0,2025-03
+ORD10161,2025-03-12,CUST0138,South,Electronics,Smart Watch,2,2999.0,0.0,UPI,5998.0,2025-03
+ORD10162,2025-03-12,CUST0123,South,Beauty & Personal Care,Perfume,1,899.0,0.0,Credit Card,899.0,2025-03
+ORD10163,2025-03-13,CUST0055,North,Fashion,Denim Jeans,5,1299.0,0.05,UPI,6170.25,2025-03
+ORD10164,2025-03-13,CUST0130,South,Beauty & Personal Care,Face Wash,4,249.0,0.0,Cash on Delivery,996.0,2025-03
+ORD10165,2025-03-15,CUST0260,North,Beauty & Personal Care,Face Wash,2,249.0,0.15,Credit Card,423.3,2025-03
+ORD10166,2025-03-15,CUST0376,North,Beauty & Personal Care,Perfume,1,899.0,0.1,Credit Card,809.1,2025-03
+ORD10167,2025-03-15,CUST0283,East,Sports & Fitness,Dumbbell Set,1,1599.0,0.0,Cash on Delivery,1599.0,2025-03
+ORD10168,2025-03-16,CUST0341,East,Beauty & Personal Care,Trimmer,1,1499.0,0.2,Net Banking,1199.2,2025-03
+ORD10169,2025-03-16,CUST0257,North,Fashion,Leather Wallet,2,699.0,0.1,Debit Card,1258.2,2025-03
+ORD10170,2025-03-16,CUST0407,South,Sports & Fitness,Skipping Rope,1,199.0,0.0,UPI,199.0,2025-03
+ORD10171,2025-03-16,CUST0351,North,Electronics,Power Bank 10000mAh,3,899.0,0.1,UPI,2427.3,2025-03
+ORD10172,2025-03-17,CUST0248,South,Sports & Fitness,Yoga Mat,2,699.0,0.1,UPI,1258.2,2025-03
+ORD10173,2025-03-17,CUST0130,West,Fashion,Women's Kurti,1,799.0,0.2,Cash on Delivery,639.2,2025-03
+ORD10174,2025-03-17,CUST0065,West,Beauty & Personal Care,Hair Dryer,2,1199.0,0.05,UPI,2278.1,2025-03
+ORD10175,2025-03-17,CUST0377,East,Home & Kitchen,Storage Containers,3,549.0,0.0,Cash on Delivery,1647.0,2025-03
+ORD10176,2025-03-18,CUST0085,East,Electronics,Bluetooth Speaker,2,1999.0,0.1,UPI,3598.2,2025-03
+ORD10177,2025-03-18,CUST0124,South,Electronics,USB-C Charger,4,599.0,0.15,Net Banking,2036.6,2025-03
+ORD10178,2025-03-18,CUST0386,South,Electronics,USB-C Charger,2,599.0,0.0,UPI,1198.0,2025-03
+ORD10179,2025-03-18,CUST0248,North,Fashion,Leather Wallet,3,699.0,0.0,Credit Card,2097.0,2025-03
+ORD10180,2025-03-19,CUST0291,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.2,Cash on Delivery,719.2,2025-03
+ORD10181,2025-03-19,CUST0370,West,Beauty & Personal Care,Hair Dryer,3,1199.0,0.05,Cash on Delivery,3417.15,2025-03
+ORD10182,2025-03-19,CUST0077,South,Electronics,Power Bank 10000mAh,3,899.0,0.1,Credit Card,2427.3,2025-03
+ORD10183,2025-03-19,CUST0226,West,Books,Data Science Handbook,4,799.0,0.1,UPI,2876.4,2025-03
+ORD10184,2025-03-20,CUST0329,South,Books,Children's Story Book,1,199.0,0.0,UPI,199.0,2025-03
+ORD10185,2025-03-20,CUST0121,South,Beauty & Personal Care,Perfume,5,899.0,0.1,Cash on Delivery,4045.5,2025-03
+ORD10186,2025-03-20,CUST0004,North,Beauty & Personal Care,Face Wash,5,249.0,0.0,Cash on Delivery,1245.0,2025-03
+ORD10187,2025-03-21,CUST0247,South,Electronics,USB-C Charger,4,599.0,0.0,Credit Card,2396.0,2025-03
+ORD10188,2025-03-21,CUST0044,East,Beauty & Personal Care,Trimmer,1,1499.0,0.1,Cash on Delivery,1349.1,2025-03
+ORD10189,2025-03-21,CUST0171,North,Fashion,Denim Jeans,4,1299.0,0.0,Debit Card,5196.0,2025-03
+ORD10190,2025-03-22,CUST0373,West,Electronics,Smart Watch,2,2999.0,0.0,UPI,5998.0,2025-03
+ORD10191,2025-03-22,CUST0419,North,Beauty & Personal Care,Hair Dryer,2,1199.0,0.05,Credit Card,2278.1,2025-03
+ORD10192,2025-03-22,CUST0235,East,Home & Kitchen,Bedsheet Set,1,999.0,0.2,UPI,799.2,2025-03
+ORD10193,2025-03-23,CUST0058,South,Beauty & Personal Care,Trimmer,3,1499.0,0.0,Cash on Delivery,4497.0,2025-03
+ORD10194,2025-03-23,CUST0124,South,Beauty & Personal Care,Trimmer,2,1499.0,0.0,Credit Card,2998.0,2025-03
+ORD10195,2025-03-24,CUST0196,North,Fashion,Women's Kurti,4,799.0,0.1,UPI,2876.4,2025-03
+ORD10196,2025-03-24,CUST0122,North,Electronics,Power Bank 10000mAh,1,899.0,0.2,UPI,719.2,2025-03
+ORD10197,2025-03-25,CUST0073,South,Electronics,Bluetooth Speaker,5,1999.0,0.0,Credit Card,9995.0,2025-03
+ORD10198,2025-03-25,CUST0169,North,Books,Exam Preparation Book,2,449.0,0.0,Credit Card,898.0,2025-03
+ORD10199,2025-03-25,CUST0008,South,Electronics,Wireless Earbuds,2,1499.0,0.0,Debit Card,2998.0,2025-03
+ORD10200,2025-03-26,CUST0199,South,Fashion,Denim Jeans,4,1299.0,0.1,UPI,4676.4,2025-03
+ORD10201,2025-03-26,CUST0219,West,Home & Kitchen,Storage Containers,3,549.0,0.1,UPI,1482.3,2025-03
+ORD10202,2025-03-26,CUST0041,South,Electronics,Power Bank 10000mAh,5,899.0,0.0,Net Banking,4495.0,2025-03
+ORD10203,2025-03-26,CUST0027,North,Fashion,Women's Kurti,3,799.0,0.05,Credit Card,2277.15,2025-03
+ORD10204,2025-03-26,CUST0024,North,Electronics,Bluetooth Speaker,1,1999.0,0.1,UPI,1799.1,2025-03
+ORD10205,2025-03-26,CUST0088,North,Electronics,Wireless Earbuds,1,1499.0,0.15,UPI,1274.15,2025-03
+ORD10206,2025-03-27,CUST0097,South,Sports & Fitness,Football,1,599.0,0.2,Cash on Delivery,479.2,2025-03
+ORD10207,2025-03-27,CUST0050,West,Fashion,Leather Wallet,1,699.0,0.05,UPI,664.05,2025-03
+ORD10208,2025-03-28,CUST0294,East,Home & Kitchen,Non-stick Frying Pan,5,899.0,0.15,UPI,3820.75,2025-03
+ORD10209,2025-03-28,CUST0074,Unknown,Fashion,Leather Wallet,3,699.0,0.15,Credit Card,1782.45,2025-03
+ORD10210,2025-03-28,CUST0191,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.05,Credit Card,854.05,2025-03
+ORD10211,2025-03-28,CUST0041,West,Fashion,Women's Kurti,2,799.0,0.05,Debit Card,1518.1,2025-03
+ORD10212,2025-03-28,CUST0099,West,Beauty & Personal Care,Trimmer,5,1499.0,0.2,UPI,5996.0,2025-03
+ORD10213,2025-04-01,CUST0372,West,Beauty & Personal Care,Face Wash,1,249.0,0.0,Credit Card,249.0,2025-04
+ORD10214,2025-04-01,CUST0200,North,Electronics,USB-C Charger,1,599.0,0.2,UPI,479.2,2025-04
+ORD10215,2025-04-02,CUST0236,South,Beauty & Personal Care,Moisturiser,1,349.0,0.0,Cash on Delivery,349.0,2025-04
+ORD10216,2025-04-02,CUST0006,North,Books,Children's Story Book,2,199.0,0.2,Credit Card,318.4,2025-04
+ORD10217,2025-04-02,CUST0237,North,Fashion,Leather Wallet,3,699.0,0.0,UPI,2097.0,2025-04
+ORD10218,2025-04-02,CUST0418,South,Beauty & Personal Care,Trimmer,2,1499.0,0.2,Credit Card,2398.4,2025-04
+ORD10219,2025-04-03,CUST0393,South,Fashion,Women's Kurti,2,799.0,0.0,Debit Card,1598.0,2025-04
+ORD10220,2025-04-03,CUST0419,West,Beauty & Personal Care,Moisturiser,1,349.0,0.1,Debit Card,314.1,2025-04
+ORD10221,2025-04-04,CUST0065,South,Fashion,Men's Cotton T-Shirt,1,499.0,0.15,Debit Card,424.15,2025-04
+ORD10222,2025-04-04,CUST0216,North,Electronics,Smart Watch,1,2999.0,0.2,Cash on Delivery,2399.2,2025-04
+ORD10223,2025-04-04,CUST0178,West,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.1,Credit Card,809.1,2025-04
+ORD10224,2025-04-05,CUST0361,North,Fashion,Leather Wallet,1,699.0,0.0,Credit Card,699.0,2025-04
+ORD10225,2025-04-05,CUST0406,West,Fashion,Leather Wallet,3,699.0,0.15,UPI,1782.45,2025-04
+ORD10226,2025-04-06,CUST0145,South,Fashion,Women's Kurti,3,799.0,0.1,UPI,2157.3,2025-04
+ORD10227,2025-04-06,CUST0034,West,Beauty & Personal Care,Moisturiser,4,349.0,0.0,Cash on Delivery,1396.0,2025-04
+ORD10228,2025-04-06,CUST0214,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.1,Credit Card,809.1,2025-04
+ORD10229,2025-04-07,CUST0135,West,Beauty & Personal Care,Perfume,5,899.0,0.15,UPI,3820.75,2025-04
+ORD10230,2025-04-07,CUST0382,South,Fashion,Leather Wallet,5,699.0,0.1,Cash on Delivery,3145.5,2025-04
+ORD10231,2025-04-08,CUST0187,South,Sports & Fitness,Dumbbell Set,2,1599.0,0.0,UPI,3198.0,2025-04
+ORD10232,2025-04-08,CUST0158,South,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.1,Credit Card,809.1,2025-04
+ORD10233,2025-04-09,CUST0110,East,Fashion,Men's Cotton T-Shirt,1,499.0,0.1,UPI,449.1,2025-04
+ORD10234,2025-04-09,CUST0281,South,Fashion,Men's Cotton T-Shirt,4,499.0,0.05,Cash on Delivery,1896.2,2025-04
+ORD10235,2025-04-10,CUST0407,North,Sports & Fitness,Yoga Mat,3,699.0,0.1,Debit Card,1887.3,2025-04
+ORD10236,2025-04-10,CUST0371,East,Fashion,Men's Cotton T-Shirt,1,499.0,0.1,UPI,449.1,2025-04
+ORD10237,2025-04-10,CUST0115,South,Electronics,Smart Watch,1,2999.0,0.0,UPI,2999.0,2025-04
+ORD10238,2025-04-10,CUST0222,South,Sports & Fitness,Cricket Bat,1,1299.0,0.2,Debit Card,1039.2,2025-04
+ORD10239,2025-04-10,CUST0067,North,Fashion,Denim Jeans,1,1299.0,0.0,Net Banking,1299.0,2025-04
+ORD10240,2025-04-10,CUST0182,East,Fashion,Women's Kurti,3,799.0,0.0,UPI,2397.0,2025-04
+ORD10241,2025-04-10,CUST0321,South,Electronics,Power Bank 10000mAh,3,899.0,0.0,Cash on Delivery,2697.0,2025-04
+ORD10242,2025-04-11,CUST0138,South,Sports & Fitness,Football,2,599.0,0.15,Credit Card,1018.3,2025-04
+ORD10243,2025-04-11,CUST0255,South,Electronics,Bluetooth Speaker,3,1999.0,0.0,Cash on Delivery,5997.0,2025-04
+ORD10244,2025-04-11,CUST0052,West,Sports & Fitness,Football,1,599.0,0.0,UPI,599.0,2025-04
+ORD10245,2025-04-11,CUST0296,North,Books,Python Programming Guide,2,599.0,0.1,Credit Card,1078.2,2025-04
+ORD10246,2025-04-12,CUST0137,South,Sports & Fitness,Cricket Bat,4,1299.0,0.05,UPI,4936.2,2025-04
+ORD10247,2025-04-12,CUST0285,North,Sports & Fitness,Cricket Bat,4,1299.0,0.0,Credit Card,5196.0,2025-04
+ORD10248,2025-04-12,CUST0166,North,Books,Exam Preparation Book,2,449.0,0.2,Credit Card,718.4,2025-04
+ORD10249,2025-04-13,CUST0366,East,Fashion,Men's Cotton T-Shirt,1,499.0,0.15,UPI,424.15,2025-04
+ORD10250,2025-04-13,CUST0209,East,Beauty & Personal Care,Face Wash,5,249.0,0.0,Cash on Delivery,1245.0,2025-04
+ORD10251,2025-04-13,CUST0272,West,Sports & Fitness,Cricket Bat,1,1299.0,0.15,Debit Card,1104.15,2025-04
+ORD10252,2025-04-14,CUST0083,West,Books,Data Science Handbook,1,799.0,0.2,UPI,639.2,2025-04
+ORD10253,2025-04-14,CUST0298,North,Beauty & Personal Care,Trimmer,2,1499.0,0.0,Credit Card,2998.0,2025-04
+ORD10254,2025-04-14,CUST0003,South,Fashion,Running Shoes,1,1899.0,0.1,Cash on Delivery,1709.1,2025-04
+ORD10255,2025-04-15,CUST0288,North,Fashion,Leather Wallet,1,699.0,0.15,Cash on Delivery,594.15,2025-04
+ORD10256,2025-04-15,CUST0224,East,Fashion,Denim Jeans,4,1299.0,0.0,Net Banking,5196.0,2025-04
+ORD10257,2025-04-16,CUST0387,North,Books,Python Programming Guide,1,599.0,0.0,Credit Card,599.0,2025-04
+ORD10258,2025-04-16,CUST0406,West,Sports & Fitness,Yoga Mat,3,699.0,0.05,UPI,1992.15,2025-04
+ORD10259,2025-04-16,CUST0348,East,Sports & Fitness,Skipping Rope,1,199.0,0.1,UPI,179.1,2025-04
+ORD10260,2025-04-17,CUST0257,East,Electronics,Power Bank 10000mAh,2,899.0,0.0,UPI,1798.0,2025-04
+ORD10261,2025-04-17,CUST0157,East,Electronics,Power Bank 10000mAh,2,899.0,0.0,Cash on Delivery,1798.0,2025-04
+ORD10262,2025-04-17,CUST0348,North,Beauty & Personal Care,Face Wash,1,249.0,0.1,Debit Card,224.1,2025-04
+ORD10263,2025-04-18,CUST0065,North,Electronics,Wireless Earbuds,5,1499.0,0.15,UPI,6370.75,2025-04
+ORD10264,2025-04-18,CUST0046,East,Sports & Fitness,Cricket Bat,1,1299.0,0.2,Cash on Delivery,1039.2,2025-04
+ORD10265,2025-04-19,CUST0055,North,Sports & Fitness,Yoga Mat,4,699.0,0.0,UPI,2796.0,2025-04
+ORD10266,2025-04-20,CUST0144,South,Electronics,Bluetooth Speaker,1,1999.0,0.0,Cash on Delivery,1999.0,2025-04
+ORD10267,2025-04-20,CUST0249,East,Beauty & Personal Care,Trimmer,4,1499.0,0.05,UPI,5696.2,2025-04
+ORD10268,2025-04-20,CUST0184,East,Books,Python Programming Guide,3,599.0,0.0,UPI,1797.0,2025-04
+ORD10269,2025-04-20,CUST0156,North,Electronics,Wireless Earbuds,1,1499.0,0.05,UPI,1424.05,2025-04
+ORD10270,2025-04-21,CUST0144,West,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.0,UPI,899.0,2025-04
+ORD10271,2025-04-21,CUST0151,South,Fashion,Men's Cotton T-Shirt,2,499.0,0.1,Debit Card,898.2,2025-04
+ORD10272,2025-04-21,CUST0341,East,Fashion,Leather Wallet,1,699.0,0.1,Debit Card,629.1,2025-04
+ORD10273,2025-04-22,CUST0134,South,Home & Kitchen,Steel Water Bottle,4,399.0,0.2,Net Banking,1276.8,2025-04
+ORD10274,2025-04-22,CUST0221,West,Beauty & Personal Care,Moisturiser,2,349.0,0.0,Debit Card,698.0,2025-04
+ORD10275,2025-04-23,CUST0196,South,Fashion,Men's Cotton T-Shirt,1,499.0,0.0,UPI,499.0,2025-04
+ORD10276,2025-04-24,CUST0111,South,Fashion,Denim Jeans,1,1299.0,0.1,UPI,1169.1,2025-04
+ORD10277,2025-04-24,CUST0196,West,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.0,UPI,1798.0,2025-04
+ORD10278,2025-04-25,CUST0109,East,Home & Kitchen,Mixer Grinder,5,2799.0,0.0,Net Banking,13995.0,2025-04
+ORD10279,2025-04-25,CUST0387,North,Beauty & Personal Care,Trimmer,1,1499.0,0.0,Debit Card,1499.0,2025-04
+ORD10280,2025-04-25,CUST0202,West,Fashion,Running Shoes,2,1899.0,0.05,UPI,3608.1,2025-04
+ORD10281,2025-04-25,CUST0045,North,Beauty & Personal Care,Trimmer,3,1499.0,0.2,Debit Card,3597.6,2025-04
+ORD10282,2025-04-26,CUST0419,North,Electronics,USB-C Charger,1,599.0,0.1,UPI,539.1,2025-04
+ORD10283,2025-04-26,CUST0067,North,Fashion,Denim Jeans,4,1299.0,0.0,Credit Card,5196.0,2025-04
+ORD10284,2025-04-26,CUST0030,West,Electronics,Wireless Earbuds,1,1499.0,0.05,UPI,1424.05,2025-04
+ORD10285,2025-04-26,CUST0061,South,Electronics,Wireless Earbuds,1,1499.0,0.0,UPI,1499.0,2025-04
+ORD10286,2025-04-26,CUST0090,East,Beauty & Personal Care,Face Wash,2,249.0,0.1,Debit Card,448.2,2025-04
+ORD10287,2025-04-27,CUST0126,South,Fashion,Denim Jeans,5,1299.0,0.0,UPI,6495.0,2025-04
+ORD10288,2025-04-27,CUST0252,North,Beauty & Personal Care,Perfume,5,899.0,0.0,Credit Card,4495.0,2025-04
+ORD10289,2025-04-28,CUST0290,South,Fashion,Denim Jeans,2,1299.0,0.0,Cash on Delivery,2598.0,2025-04
+ORD10290,2025-04-28,CUST0174,North,Beauty & Personal Care,Perfume,5,899.0,0.0,UPI,4495.0,2025-04
+ORD10291,2025-05-01,CUST0106,East,Fashion,Running Shoes,5,1899.0,0.0,UPI,9495.0,2025-05
+ORD10292,2025-05-01,CUST0394,East,Beauty & Personal Care,Perfume,1,899.0,0.0,Credit Card,899.0,2025-05
+ORD10293,2025-05-01,CUST0127,West,Fashion,Women's Kurti,2,799.0,0.0,Cash on Delivery,1598.0,2025-05
+ORD10294,2025-05-01,CUST0117,East,Home & Kitchen,Mixer Grinder,1,2799.0,0.05,Debit Card,2659.05,2025-05
+ORD10295,2025-05-01,CUST0008,North,Sports & Fitness,Cricket Bat,1,1299.0,0.05,Net Banking,1234.05,2025-05
+ORD10296,2025-05-01,CUST0123,South,Home & Kitchen,Mixer Grinder,4,2799.0,0.15,UPI,9516.6,2025-05
+ORD10297,2025-05-01,CUST0111,South,Beauty & Personal Care,Hair Dryer,3,1199.0,0.0,UPI,3597.0,2025-05
+ORD10298,2025-05-01,CUST0150,West,Electronics,Power Bank 10000mAh,3,899.0,0.0,UPI,2697.0,2025-05
+ORD10299,2025-05-02,CUST0218,West,Fashion,Men's Cotton T-Shirt,4,499.0,0.1,Credit Card,1796.4,2025-05
+ORD10300,2025-05-02,CUST0336,North,Fashion,Leather Wallet,4,699.0,0.15,Debit Card,2376.6,2025-05
+ORD10301,2025-05-02,CUST0027,West,Electronics,Bluetooth Speaker,5,1999.0,0.0,Debit Card,9995.0,2025-05
+ORD10302,2025-05-02,CUST0153,West,Books,Children's Story Book,1,199.0,0.1,UPI,179.1,2025-05
+ORD10304,2025-05-02,CUST0398,East,Beauty & Personal Care,Moisturiser,1,349.0,0.15,Cash on Delivery,296.65,2025-05
+ORD10305,2025-05-02,CUST0268,North,Home & Kitchen,Bedsheet Set,1,999.0,0.15,Net Banking,849.15,2025-05
+ORD10306,2025-05-02,CUST0246,South,Beauty & Personal Care,Trimmer,1,1499.0,0.1,UPI,1349.1,2025-05
+ORD10307,2025-05-04,CUST0293,South,Sports & Fitness,Cricket Bat,3,1299.0,0.05,Debit Card,3702.15,2025-05
+ORD10308,2025-05-04,CUST0217,East,Sports & Fitness,Football,3,599.0,0.1,Credit Card,1617.3,2025-05
+ORD10309,2025-05-04,CUST0266,South,Fashion,Running Shoes,2,1899.0,0.05,Credit Card,3608.1,2025-05
+ORD10310,2025-05-05,CUST0346,West,Electronics,Smart Watch,1,2999.0,0.15,UPI,2549.15,2025-05
+ORD10311,2025-05-06,CUST0268,South,Sports & Fitness,Cricket Bat,4,1299.0,0.1,UPI,4676.4,2025-05
+ORD10312,2025-05-06,CUST0011,North,Fashion,Women's Kurti,1,799.0,0.1,Cash on Delivery,719.1,2025-05
+ORD10313,2025-05-07,CUST0398,North,Beauty & Personal Care,Perfume,5,899.0,0.15,Debit Card,3820.75,2025-05
+ORD10314,2025-05-07,CUST0215,South,Home & Kitchen,Mixer Grinder,1,2799.0,0.1,Debit Card,2519.1,2025-05
+ORD10315,2025-05-07,CUST0211,North,Beauty & Personal Care,Trimmer,2,1499.0,0.1,Debit Card,2698.2,2025-05
+ORD10316,2025-05-07,CUST0064,North,Electronics,Bluetooth Speaker,5,1999.0,0.05,Debit Card,9495.25,2025-05
+ORD10317,2025-05-07,CUST0397,West,Fashion,Women's Kurti,3,799.0,0.2,UPI,1917.6,2025-05
+ORD10318,2025-05-07,CUST0402,West,Fashion,Denim Jeans,2,1299.0,0.2,UPI,2078.4,2025-05
+ORD10319,2025-05-08,CUST0123,South,Home & Kitchen,Mixer Grinder,2,2799.0,0.05,UPI,5318.1,2025-05
+ORD10320,2025-05-09,CUST0215,South,Home & Kitchen,Steel Water Bottle,1,399.0,0.15,UPI,339.15,2025-05
+ORD10321,2025-05-09,CUST0204,East,Fashion,Leather Wallet,2,699.0,0.15,UPI,1188.3,2025-05
+ORD10322,2025-05-09,CUST0405,South,Books,Data Science Handbook,1,799.0,0.2,UPI,639.2,2025-05
+ORD10323,2025-05-09,CUST0346,South,Sports & Fitness,Football,5,599.0,0.1,UPI,2695.5,2025-05
+ORD10324,2025-05-09,CUST0121,West,Home & Kitchen,Steel Water Bottle,1,399.0,0.05,Cash on Delivery,379.05,2025-05
+ORD10325,2025-05-10,CUST0163,South,Books,Exam Preparation Book,1,449.0,0.05,Net Banking,426.55,2025-05
+ORD10326,2025-05-11,CUST0135,South,Books,Exam Preparation Book,4,449.0,0.0,UPI,1796.0,2025-05
+ORD10327,2025-05-11,CUST0028,North,Home & Kitchen,Bedsheet Set,3,999.0,0.15,UPI,2547.45,2025-05
+ORD10328,2025-05-11,CUST0189,North,Fashion,Leather Wallet,3,699.0,0.0,UPI,2097.0,2025-05
+ORD10330,2025-05-12,CUST0065,West,Fashion,Running Shoes,1,1899.0,0.15,Credit Card,1614.15,2025-05
+ORD10331,2025-05-14,CUST0160,North,Sports & Fitness,Skipping Rope,2,199.0,0.0,Debit Card,398.0,2025-05
+ORD10332,2025-05-14,CUST0281,West,Electronics,Power Bank 10000mAh,2,899.0,0.15,Credit Card,1528.3,2025-05
+ORD10333,2025-05-15,CUST0158,West,Fashion,Men's Cotton T-Shirt,2,499.0,0.2,UPI,798.4,2025-05
+ORD10334,2025-05-15,CUST0231,North,Fashion,Women's Kurti,3,799.0,0.1,Cash on Delivery,2157.3,2025-05
+ORD10335,2025-05-15,CUST0413,North,Electronics,Wireless Earbuds,2,1499.0,0.15,Cash on Delivery,2548.3,2025-05
+ORD10336,2025-05-15,CUST0125,West,Fashion,Denim Jeans,1,1299.0,0.0,Cash on Delivery,1299.0,2025-05
+ORD10337,2025-05-16,CUST0407,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.2,UPI,719.2,2025-05
+ORD10338,2025-05-16,CUST0245,South,Beauty & Personal Care,Face Wash,5,249.0,0.15,Cash on Delivery,1058.25,2025-05
+ORD10339,2025-05-16,CUST0140,West,Electronics,Bluetooth Speaker,2,1999.0,0.15,Cash on Delivery,3398.3,2025-05
+ORD10340,2025-05-17,CUST0270,North,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.05,Net Banking,1708.1,2025-05
+ORD10341,2025-05-17,CUST0248,East,Sports & Fitness,Yoga Mat,4,699.0,0.0,Debit Card,2796.0,2025-05
+ORD10342,2025-05-17,CUST0282,South,Sports & Fitness,Skipping Rope,2,199.0,0.15,UPI,338.3,2025-05
+ORD10343,2025-05-18,CUST0317,North,Sports & Fitness,Dumbbell Set,2,1599.0,0.1,UPI,2878.2,2025-05
+ORD10344,2025-05-19,CUST0040,West,Beauty & Personal Care,Hair Dryer,1,1199.0,0.1,Cash on Delivery,1079.1,2025-05
+ORD10345,2025-05-19,CUST0187,East,Electronics,Bluetooth Speaker,5,1999.0,0.1,Cash on Delivery,8995.5,2025-05
+ORD10346,2025-05-19,CUST0132,South,Home & Kitchen,Storage Containers,2,549.0,0.0,Debit Card,1098.0,2025-05
+ORD10347,2025-05-19,CUST0070,East,Fashion,Denim Jeans,1,1299.0,0.0,UPI,1299.0,2025-05
+ORD10348,2025-05-19,CUST0152,West,Beauty & Personal Care,Moisturiser,2,349.0,0.1,Credit Card,628.2,2025-05
+ORD10349,2025-05-19,CUST0149,South,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.0,UPI,899.0,2025-05
+ORD10350,2025-05-20,CUST0122,West,Books,Novel (Paperback),1,299.0,0.05,Credit Card,284.05,2025-05
+ORD10351,2025-05-20,CUST0234,East,Home & Kitchen,Bedsheet Set,1,999.0,0.1,Cash on Delivery,899.1,2025-05
+ORD10352,2025-05-20,CUST0394,South,Books,Data Science Handbook,1,799.0,0.0,Debit Card,799.0,2025-05
+ORD10353,2025-05-21,CUST0076,West,Electronics,Wireless Earbuds,2,1499.0,0.1,Debit Card,2698.2,2025-05
+ORD10354,2025-05-21,CUST0017,East,Fashion,Denim Jeans,1,1299.0,0.0,UPI,1299.0,2025-05
+ORD10355,2025-05-22,CUST0023,East,Sports & Fitness,Football,5,599.0,0.0,Debit Card,2995.0,2025-05
+ORD10356,2025-05-22,CUST0183,North,Beauty & Personal Care,Face Wash,3,249.0,0.0,Cash on Delivery,747.0,2025-05
+ORD10357,2025-05-23,CUST0116,West,Sports & Fitness,Dumbbell Set,1,1599.0,0.0,Debit Card,1599.0,2025-05
+ORD10358,2025-05-23,CUST0133,West,Sports & Fitness,Dumbbell Set,5,1599.0,0.2,Cash on Delivery,6396.0,2025-05
+ORD10359,2025-05-23,CUST0355,East,Fashion,Denim Jeans,3,1299.0,0.0,UPI,3897.0,2025-05
+ORD10360,2025-05-24,CUST0350,West,Sports & Fitness,Dumbbell Set,1,1599.0,0.0,Credit Card,1599.0,2025-05
+ORD10361,2025-05-24,CUST0116,West,Home & Kitchen,Mixer Grinder,2,2799.0,0.0,UPI,5598.0,2025-05
+ORD10362,2025-05-24,CUST0312,North,Electronics,Power Bank 10000mAh,1,899.0,0.0,Cash on Delivery,899.0,2025-05
+ORD10363,2025-05-24,CUST0319,West,Fashion,Leather Wallet,2,699.0,0.0,UPI,1398.0,2025-05
+ORD10364,2025-05-24,CUST0155,North,Sports & Fitness,Yoga Mat,3,699.0,0.0,UPI,2097.0,2025-05
+ORD10365,2025-05-25,CUST0211,East,Sports & Fitness,Skipping Rope,2,199.0,0.1,Cash on Delivery,358.2,2025-05
+ORD10366,2025-05-25,CUST0415,West,Books,Python Programming Guide,1,599.0,0.1,UPI,539.1,2025-05
+ORD10367,2025-05-25,CUST0129,South,Beauty & Personal Care,Trimmer,1,1499.0,0.0,UPI,1499.0,2025-05
+ORD10368,2025-05-26,CUST0171,Unknown,Sports & Fitness,Cricket Bat,1,1299.0,0.0,Net Banking,1299.0,2025-05
+ORD10369,2025-05-26,CUST0044,South,Home & Kitchen,Storage Containers,2,549.0,0.1,Net Banking,988.2,2025-05
+ORD10370,2025-05-27,CUST0313,West,Home & Kitchen,Bedsheet Set,1,999.0,0.15,Cash on Delivery,849.15,2025-05
+ORD10371,2025-05-27,CUST0046,West,Home & Kitchen,Steel Water Bottle,1,399.0,0.05,UPI,379.05,2025-05
+ORD10372,2025-05-27,CUST0186,North,Home & Kitchen,Steel Water Bottle,3,399.0,0.05,UPI,1137.15,2025-05
+ORD10373,2025-05-28,CUST0091,South,Books,Python Programming Guide,2,599.0,0.0,UPI,1198.0,2025-05
+ORD10374,2025-05-28,CUST0337,North,Home & Kitchen,Steel Water Bottle,4,399.0,0.1,UPI,1436.4,2025-05
+ORD10375,2025-05-28,CUST0094,North,Fashion,Denim Jeans,1,1299.0,0.0,Net Banking,1299.0,2025-05
+ORD10376,2025-05-28,CUST0407,Unknown,Fashion,Men's Cotton T-Shirt,2,499.0,0.0,UPI,998.0,2025-05
+ORD10377,2025-06-01,CUST0241,North,Electronics,Smart Watch,2,2999.0,0.1,UPI,5398.2,2025-06
+ORD10378,2025-06-02,CUST0125,North,Fashion,Denim Jeans,4,1299.0,0.15,UPI,4416.6,2025-06
+ORD10379,2025-06-02,CUST0076,West,Sports & Fitness,Football,2,599.0,0.15,UPI,1018.3,2025-06
+ORD10380,2025-06-02,CUST0306,South,Electronics,Wireless Earbuds,2,1499.0,0.05,UPI,2848.1,2025-06
+ORD10382,2025-06-02,CUST0384,North,Sports & Fitness,Dumbbell Set,1,1599.0,0.1,Net Banking,1439.1,2025-06
+ORD10383,2025-06-03,CUST0336,South,Beauty & Personal Care,Hair Dryer,5,1199.0,0.2,Credit Card,4796.0,2025-06
+ORD10384,2025-06-04,CUST0103,West,Books,Python Programming Guide,2,599.0,0.05,Debit Card,1138.1,2025-06
+ORD10385,2025-06-04,CUST0065,West,Fashion,Leather Wallet,3,699.0,0.1,Cash on Delivery,1887.3,2025-06
+ORD10386,2025-06-04,CUST0111,East,Electronics,Bluetooth Speaker,1,1999.0,0.0,UPI,1999.0,2025-06
+ORD10387,2025-06-04,CUST0404,South,Fashion,Women's Kurti,1,799.0,0.1,UPI,719.1,2025-06
+ORD10388,2025-06-04,CUST0229,South,Home & Kitchen,Storage Containers,5,549.0,0.0,Net Banking,2745.0,2025-06
+ORD10389,2025-06-04,CUST0180,South,Sports & Fitness,Dumbbell Set,1,1599.0,0.0,Debit Card,1599.0,2025-06
+ORD10390,2025-06-05,CUST0343,South,Home & Kitchen,Bedsheet Set,1,999.0,0.1,Credit Card,899.1,2025-06
+ORD10391,2025-06-05,CUST0224,South,Books,Children's Story Book,3,199.0,0.1,Cash on Delivery,537.3,2025-06
+ORD10392,2025-06-06,CUST0177,South,Home & Kitchen,Bedsheet Set,1,999.0,0.0,UPI,999.0,2025-06
+ORD10393,2025-06-06,CUST0081,North,Books,Python Programming Guide,3,599.0,0.1,Cash on Delivery,1617.3,2025-06
+ORD10394,2025-06-06,CUST0193,West,Books,Exam Preparation Book,1,449.0,0.2,Credit Card,359.2,2025-06
+ORD10395,2025-06-06,CUST0055,South,Sports & Fitness,Dumbbell Set,5,1599.0,0.0,Debit Card,7995.0,2025-06
+ORD10396,2025-06-08,CUST0067,South,Books,Exam Preparation Book,1,449.0,0.1,Credit Card,404.1,2025-06
+ORD10397,2025-06-08,CUST0191,South,Beauty & Personal Care,Trimmer,1,1499.0,0.0,UPI,1499.0,2025-06
+ORD10398,2025-06-08,CUST0298,West,Fashion,Men's Cotton T-Shirt,1,499.0,0.2,Cash on Delivery,399.2,2025-06
+ORD10399,2025-06-08,CUST0271,North,Home & Kitchen,Mixer Grinder,2,2799.0,0.0,Net Banking,5598.0,2025-06
+ORD10400,2025-06-09,CUST0041,East,Fashion,Women's Kurti,2,799.0,0.1,UPI,1438.2,2025-06
+ORD10401,2025-06-09,CUST0059,North,Fashion,Women's Kurti,3,799.0,0.1,UPI,2157.3,2025-06
+ORD10402,2025-06-09,CUST0241,East,Sports & Fitness,Yoga Mat,1,699.0,0.05,UPI,664.05,2025-06
+ORD10403,2025-06-10,CUST0034,East,Books,Novel (Paperback),5,299.0,0.0,Cash on Delivery,1495.0,2025-06
+ORD10404,2025-06-10,CUST0202,North,Beauty & Personal Care,Face Wash,1,249.0,0.05,UPI,236.55,2025-06
+ORD10405,2025-06-11,CUST0088,East,Fashion,Running Shoes,1,1899.0,0.15,UPI,1614.15,2025-06
+ORD10406,2025-06-11,CUST0155,South,Beauty & Personal Care,Hair Dryer,4,1199.0,0.15,UPI,4076.6,2025-06
+ORD10407,2025-06-11,CUST0271,East,Electronics,USB-C Charger,2,599.0,0.0,UPI,1198.0,2025-06
+ORD10408,2025-06-12,CUST0226,Unknown,Electronics,USB-C Charger,1,599.0,0.1,Cash on Delivery,539.1,2025-06
+ORD10409,2025-06-12,CUST0268,West,Electronics,Wireless Earbuds,1,1499.0,0.15,UPI,1274.15,2025-06
+ORD10410,2025-06-12,CUST0153,West,Beauty & Personal Care,Trimmer,1,1499.0,0.05,Credit Card,1424.05,2025-06
+ORD10411,2025-06-12,CUST0224,South,Beauty & Personal Care,Moisturiser,3,349.0,0.1,UPI,942.3,2025-06
+ORD10412,2025-06-12,CUST0071,West,Beauty & Personal Care,Hair Dryer,3,1199.0,0.15,UPI,3057.45,2025-06
+ORD10413,2025-06-13,CUST0294,East,Electronics,Power Bank 10000mAh,2,899.0,0.05,Credit Card,1708.1,2025-06
+ORD10414,2025-06-13,CUST0079,South,Home & Kitchen,Storage Containers,5,549.0,0.0,UPI,2745.0,2025-06
+ORD10415,2025-06-13,CUST0229,South,Beauty & Personal Care,Hair Dryer,3,1199.0,0.1,Net Banking,3237.3,2025-06
+ORD10416,2025-06-14,CUST0055,West,Home & Kitchen,Mixer Grinder,3,2799.0,0.0,Debit Card,8397.0,2025-06
+ORD10417,2025-06-14,CUST0161,West,Electronics,Power Bank 10000mAh,2,899.0,0.0,Debit Card,1798.0,2025-06
+ORD10418,2025-06-14,CUST0145,West,Beauty & Personal Care,Face Wash,3,249.0,0.0,Debit Card,747.0,2025-06
+ORD10419,2025-06-14,CUST0210,South,Home & Kitchen,Steel Water Bottle,2,399.0,0.0,Cash on Delivery,798.0,2025-06
+ORD10420,2025-06-14,CUST0033,West,Fashion,Men's Cotton T-Shirt,1,499.0,0.1,Credit Card,449.1,2025-06
+ORD10421,2025-06-15,CUST0315,North,Electronics,Power Bank 10000mAh,1,899.0,0.1,UPI,809.1,2025-06
+ORD10422,2025-06-15,CUST0059,South,Beauty & Personal Care,Hair Dryer,1,1199.0,0.0,Credit Card,1199.0,2025-06
+ORD10423,2025-06-15,CUST0023,West,Electronics,Smart Watch,3,2999.0,0.0,UPI,8997.0,2025-06
+ORD10424,2025-06-16,CUST0386,East,Fashion,Women's Kurti,2,799.0,0.1,Credit Card,1438.2,2025-06
+ORD10425,2025-06-16,CUST0223,North,Home & Kitchen,Mixer Grinder,2,2799.0,0.2,Cash on Delivery,4478.4,2025-06
+ORD10426,2025-06-16,CUST0213,North,Beauty & Personal Care,Hair Dryer,2,1199.0,0.0,UPI,2398.0,2025-06
+ORD10427,2025-06-16,CUST0050,West,Fashion,Men's Cotton T-Shirt,2,499.0,0.0,Cash on Delivery,998.0,2025-06
+ORD10428,2025-06-16,CUST0085,East,Fashion,Running Shoes,1,1899.0,0.15,Credit Card,1614.15,2025-06
+ORD10429,2025-06-18,CUST0383,East,Home & Kitchen,Bedsheet Set,2,999.0,0.0,Net Banking,1998.0,2025-06
+ORD10430,2025-06-18,CUST0317,South,Fashion,Leather Wallet,1,699.0,0.05,Debit Card,664.05,2025-06
+ORD10431,2025-06-18,CUST0404,East,Home & Kitchen,Bedsheet Set,2,999.0,0.2,Net Banking,1598.4,2025-06
+ORD10432,2025-06-18,CUST0199,North,Fashion,Leather Wallet,5,699.0,0.0,Debit Card,3495.0,2025-06
+ORD10433,2025-06-19,CUST0331,South,Fashion,Men's Cotton T-Shirt,5,499.0,0.0,UPI,2495.0,2025-06
+ORD10434,2025-06-19,CUST0046,East,Sports & Fitness,Football,2,599.0,0.1,Net Banking,1078.2,2025-06
+ORD10435,2025-06-19,CUST0212,East,Fashion,Running Shoes,3,1899.0,0.0,Credit Card,5697.0,2025-06
+ORD10436,2025-06-20,CUST0310,West,Books,Exam Preparation Book,1,449.0,0.05,Cash on Delivery,426.55,2025-06
+ORD10437,2025-06-20,CUST0174,South,Beauty & Personal Care,Trimmer,1,1499.0,0.0,Cash on Delivery,1499.0,2025-06
+ORD10438,2025-06-20,CUST0174,North,Fashion,Denim Jeans,2,1299.0,0.0,Credit Card,2598.0,2025-06
+ORD10439,2025-06-21,CUST0055,South,Home & Kitchen,Bedsheet Set,1,999.0,0.05,UPI,949.05,2025-06
+ORD10440,2025-06-21,CUST0007,East,Sports & Fitness,Yoga Mat,3,699.0,0.1,Credit Card,1887.3,2025-06
+ORD10441,2025-06-21,CUST0161,South,Home & Kitchen,Mixer Grinder,3,2799.0,0.15,UPI,7137.45,2025-06
+ORD10442,2025-06-21,CUST0063,South,Fashion,Running Shoes,4,1899.0,0.1,Net Banking,6836.4,2025-06
+ORD10443,2025-06-21,CUST0172,South,Beauty & Personal Care,Moisturiser,1,349.0,0.1,UPI,314.1,2025-06
+ORD10444,2025-06-21,CUST0102,North,Fashion,Men's Cotton T-Shirt,1,499.0,0.0,Credit Card,499.0,2025-06
+ORD10445,2025-06-22,CUST0404,West,Sports & Fitness,Skipping Rope,2,199.0,0.0,Cash on Delivery,398.0,2025-06
+ORD10446,2025-06-22,CUST0113,West,Beauty & Personal Care,Perfume,3,899.0,0.1,Credit Card,2427.3,2025-06
+ORD10447,2025-06-23,CUST0391,West,Fashion,Denim Jeans,3,1299.0,0.0,Credit Card,3897.0,2025-06
+ORD10448,2025-06-23,CUST0402,West,Fashion,Denim Jeans,3,1299.0,0.0,UPI,3897.0,2025-06
+ORD10449,2025-06-23,CUST0417,North,Sports & Fitness,Football,1,599.0,0.0,Debit Card,599.0,2025-06
+ORD10450,2025-06-23,CUST0078,North,Beauty & Personal Care,Moisturiser,2,349.0,0.1,Credit Card,628.2,2025-06
+ORD10451,2025-06-24,CUST0206,North,Fashion,Running Shoes,3,1899.0,0.15,Debit Card,4842.45,2025-06
+ORD10452,2025-06-24,CUST0183,South,Fashion,Denim Jeans,3,1299.0,0.0,Credit Card,3897.0,2025-06
+ORD10453,2025-06-24,CUST0407,South,Fashion,Men's Cotton T-Shirt,2,499.0,0.0,Cash on Delivery,998.0,2025-06
+ORD10454,2025-06-24,CUST0183,South,Electronics,Smart Watch,1,2999.0,0.0,Credit Card,2999.0,2025-06
+ORD10455,2025-06-25,CUST0389,West,Fashion,Leather Wallet,2,699.0,0.05,UPI,1328.1,2025-06
+ORD10456,2025-06-25,CUST0349,North,Home & Kitchen,Non-stick Frying Pan,4,899.0,0.05,UPI,3416.2,2025-06
+ORD10457,2025-06-25,CUST0058,East,Fashion,Men's Cotton T-Shirt,1,499.0,0.1,UPI,449.1,2025-06
+ORD10458,2025-06-26,CUST0046,North,Electronics,Smart Watch,1,2999.0,0.0,UPI,2999.0,2025-06
+ORD10459,2025-06-26,CUST0327,West,Fashion,Running Shoes,1,1899.0,0.15,Credit Card,1614.15,2025-06
+ORD10460,2025-06-27,CUST0399,North,Sports & Fitness,Yoga Mat,3,699.0,0.15,Cash on Delivery,1782.45,2025-06
+ORD10461,2025-06-27,CUST0045,North,Home & Kitchen,Storage Containers,2,549.0,0.0,Credit Card,1098.0,2025-06
+ORD10462,2025-06-28,CUST0292,South,Fashion,Denim Jeans,1,1299.0,0.0,UPI,1299.0,2025-06
+ORD10463,2025-07-01,CUST0296,South,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.0,Cash on Delivery,899.0,2025-07
+ORD10464,2025-07-01,CUST0330,South,Home & Kitchen,Mixer Grinder,1,2799.0,0.1,Cash on Delivery,2519.1,2025-07
+ORD10465,2025-07-01,CUST0358,East,Fashion,Men's Cotton T-Shirt,4,499.0,0.15,Debit Card,1696.6,2025-07
+ORD10466,2025-07-02,CUST0139,East,Electronics,Bluetooth Speaker,5,1999.0,0.0,UPI,9995.0,2025-07
+ORD10467,2025-07-02,CUST0020,East,Home & Kitchen,Storage Containers,5,549.0,0.1,UPI,2470.5,2025-07
+ORD10468,2025-07-02,CUST0384,South,Fashion,Running Shoes,1,1899.0,0.1,Net Banking,1709.1,2025-07
+ORD10469,2025-07-02,CUST0177,West,Beauty & Personal Care,Trimmer,1,1499.0,0.05,Cash on Delivery,1424.05,2025-07
+ORD10470,2025-07-03,CUST0374,East,Sports & Fitness,Dumbbell Set,1,1599.0,0.0,Net Banking,1599.0,2025-07
+ORD10471,2025-07-03,CUST0266,South,Home & Kitchen,Storage Containers,5,549.0,0.0,Debit Card,2745.0,2025-07
+ORD10472,2025-07-04,CUST0262,South,Books,Novel (Paperback),2,299.0,0.0,UPI,598.0,2025-07
+ORD10473,2025-07-04,CUST0117,South,Beauty & Personal Care,Perfume,1,899.0,0.1,Cash on Delivery,809.1,2025-07
+ORD10474,2025-07-06,CUST0167,East,Electronics,USB-C Charger,1,599.0,0.0,Net Banking,599.0,2025-07
+ORD10475,2025-07-08,CUST0345,South,Electronics,Bluetooth Speaker,1,1999.0,0.1,UPI,1799.1,2025-07
+ORD10476,2025-07-08,CUST0035,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.0,Net Banking,899.0,2025-07
+ORD10477,2025-07-08,CUST0283,South,Beauty & Personal Care,Face Wash,1,249.0,0.15,UPI,211.65,2025-07
+ORD10478,2025-07-08,CUST0357,South,Fashion,Denim Jeans,1,1299.0,0.0,UPI,1299.0,2025-07
+ORD10479,2025-07-08,CUST0391,East,Electronics,Smart Watch,1,2999.0,0.0,Credit Card,2999.0,2025-07
+ORD10480,2025-07-09,CUST0097,North,Electronics,USB-C Charger,1,599.0,0.0,Debit Card,599.0,2025-07
+ORD10482,2025-07-09,CUST0237,East,Home & Kitchen,Steel Water Bottle,5,399.0,0.05,UPI,1895.25,2025-07
+ORD10483,2025-07-09,CUST0363,West,Fashion,Running Shoes,2,1899.0,0.15,UPI,3228.3,2025-07
+ORD10484,2025-07-10,CUST0062,South,Electronics,Wireless Earbuds,5,1499.0,0.05,UPI,7120.25,2025-07
+ORD10485,2025-07-10,CUST0318,West,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.15,UPI,764.15,2025-07
+ORD10486,2025-07-10,CUST0092,North,Sports & Fitness,Skipping Rope,5,199.0,0.2,Cash on Delivery,796.0,2025-07
+ORD10487,2025-07-12,CUST0267,North,Fashion,Denim Jeans,5,1299.0,0.0,UPI,6495.0,2025-07
+ORD10488,2025-07-12,CUST0300,South,Home & Kitchen,Storage Containers,2,549.0,0.0,Debit Card,1098.0,2025-07
+ORD10489,2025-07-13,CUST0373,West,Fashion,Leather Wallet,2,699.0,0.1,Credit Card,1258.2,2025-07
+ORD10490,2025-07-13,CUST0212,East,Electronics,Power Bank 10000mAh,4,899.0,0.0,Credit Card,3596.0,2025-07
+ORD10491,2025-07-14,CUST0381,West,Fashion,Men's Cotton T-Shirt,3,499.0,0.0,UPI,1497.0,2025-07
+ORD10492,2025-07-14,CUST0387,West,Electronics,Wireless Earbuds,3,1499.0,0.1,UPI,4047.3,2025-07
+ORD10493,2025-07-14,CUST0201,South,Sports & Fitness,Yoga Mat,2,699.0,0.1,UPI,1258.2,2025-07
+ORD10494,2025-07-15,CUST0051,North,Home & Kitchen,Non-stick Frying Pan,5,899.0,0.15,UPI,3820.75,2025-07
+ORD10495,2025-07-15,CUST0216,East,Sports & Fitness,Cricket Bat,2,1299.0,0.05,Credit Card,2468.1,2025-07
+ORD10496,2025-07-15,CUST0143,East,Electronics,Wireless Earbuds,4,1499.0,0.0,Credit Card,5996.0,2025-07
+ORD10497,2025-07-15,CUST0403,North,Sports & Fitness,Skipping Rope,2,199.0,0.0,Credit Card,398.0,2025-07
+ORD10498,2025-07-15,CUST0181,Unknown,Books,Exam Preparation Book,2,449.0,0.1,Cash on Delivery,808.2,2025-07
+ORD10499,2025-07-16,CUST0415,West,Beauty & Personal Care,Trimmer,5,1499.0,0.15,UPI,6370.75,2025-07
+ORD10500,2025-07-17,CUST0204,South,Books,Python Programming Guide,1,599.0,0.0,Net Banking,599.0,2025-07
+ORD10501,2025-07-17,CUST0397,South,Beauty & Personal Care,Trimmer,1,1499.0,0.0,Cash on Delivery,1499.0,2025-07
+ORD10502,2025-07-17,CUST0291,North,Sports & Fitness,Dumbbell Set,2,1599.0,0.0,UPI,3198.0,2025-07
+ORD10503,2025-07-18,CUST0309,North,Fashion,Running Shoes,1,1899.0,0.05,Debit Card,1804.05,2025-07
+ORD10504,2025-07-19,CUST0341,North,Beauty & Personal Care,Perfume,4,899.0,0.1,Credit Card,3236.4,2025-07
+ORD10505,2025-07-20,CUST0183,East,Electronics,Power Bank 10000mAh,3,899.0,0.15,Debit Card,2292.45,2025-07
+ORD10506,2025-07-20,CUST0067,North,Beauty & Personal Care,Trimmer,2,1499.0,0.05,Credit Card,2848.1,2025-07
+ORD10507,2025-07-21,CUST0197,West,Sports & Fitness,Dumbbell Set,2,1599.0,0.1,Credit Card,2878.2,2025-07
+ORD10508,2025-07-21,CUST0261,North,Electronics,Smart Watch,1,2999.0,0.2,UPI,2399.2,2025-07
+ORD10509,2025-07-21,CUST0373,West,Beauty & Personal Care,Hair Dryer,1,1199.0,0.0,UPI,1199.0,2025-07
+ORD10510,2025-07-21,CUST0398,West,Beauty & Personal Care,Hair Dryer,1,1199.0,0.1,Credit Card,1079.1,2025-07
+ORD10511,2025-07-22,CUST0056,West,Electronics,Power Bank 10000mAh,5,899.0,0.2,Cash on Delivery,3596.0,2025-07
+ORD10512,2025-07-23,CUST0342,West,Sports & Fitness,Cricket Bat,3,1299.0,0.0,Cash on Delivery,3897.0,2025-07
+ORD10513,2025-07-23,CUST0089,North,Books,Exam Preparation Book,4,449.0,0.0,Credit Card,1796.0,2025-07
+ORD10514,2025-07-23,CUST0289,West,Fashion,Denim Jeans,2,1299.0,0.1,Net Banking,2338.2,2025-07
+ORD10515,2025-07-23,CUST0160,South,Home & Kitchen,Steel Water Bottle,5,399.0,0.2,Debit Card,1596.0,2025-07
+ORD10516,2025-07-23,CUST0417,South,Beauty & Personal Care,Perfume,1,899.0,0.1,UPI,809.1,2025-07
+ORD10517,2025-07-23,CUST0066,North,Electronics,Bluetooth Speaker,2,1999.0,0.1,Credit Card,3598.2,2025-07
+ORD10518,2025-07-23,CUST0209,West,Electronics,Wireless Earbuds,3,1499.0,0.1,UPI,4047.3,2025-07
+ORD10519,2025-07-24,CUST0111,North,Beauty & Personal Care,Trimmer,2,1499.0,0.1,UPI,2698.2,2025-07
+ORD10520,2025-07-24,CUST0337,West,Fashion,Women's Kurti,1,799.0,0.05,UPI,759.05,2025-07
+ORD10521,2025-07-24,CUST0357,East,Electronics,Bluetooth Speaker,2,1999.0,0.05,Debit Card,3798.1,2025-07
+ORD10522,2025-07-24,CUST0410,West,Fashion,Women's Kurti,2,799.0,0.0,UPI,1598.0,2025-07
+ORD10523,2025-07-25,CUST0206,North,Sports & Fitness,Skipping Rope,1,199.0,0.15,UPI,169.15,2025-07
+ORD10524,2025-07-26,CUST0260,North,Electronics,Wireless Earbuds,1,1499.0,0.05,Net Banking,1424.05,2025-07
+ORD10525,2025-07-27,CUST0314,West,Sports & Fitness,Yoga Mat,4,699.0,0.0,Cash on Delivery,2796.0,2025-07
+ORD10526,2025-07-27,CUST0411,South,Beauty & Personal Care,Face Wash,4,249.0,0.0,Net Banking,996.0,2025-07
+ORD10527,2025-07-27,CUST0068,North,Beauty & Personal Care,Hair Dryer,5,1199.0,0.05,Credit Card,5695.25,2025-07
+ORD10528,2025-07-28,CUST0198,North,Books,Exam Preparation Book,3,449.0,0.0,Cash on Delivery,1347.0,2025-07
+ORD10529,2025-07-28,CUST0409,West,Fashion,Men's Cotton T-Shirt,4,499.0,0.2,UPI,1596.8,2025-07
+ORD10530,2025-07-28,CUST0272,West,Electronics,USB-C Charger,4,599.0,0.1,Credit Card,2156.4,2025-07
+ORD10531,2025-07-28,CUST0023,North,Electronics,Power Bank 10000mAh,2,899.0,0.05,UPI,1708.1,2025-07
+ORD10532,2025-08-01,CUST0146,West,Home & Kitchen,Mixer Grinder,1,2799.0,0.05,UPI,2659.05,2025-08
+ORD10533,2025-08-01,CUST0313,West,Electronics,Power Bank 10000mAh,2,899.0,0.1,Cash on Delivery,1618.2,2025-08
+ORD10534,2025-08-01,CUST0369,South,Electronics,Bluetooth Speaker,4,1999.0,0.0,Debit Card,7996.0,2025-08
+ORD10536,2025-08-03,CUST0416,West,Beauty & Personal Care,Hair Dryer,1,1199.0,0.2,Credit Card,959.2,2025-08
+ORD10537,2025-08-03,CUST0135,South,Beauty & Personal Care,Face Wash,1,249.0,0.2,Credit Card,199.2,2025-08
+ORD10538,2025-08-03,CUST0146,North,Fashion,Denim Jeans,2,1299.0,0.0,Credit Card,2598.0,2025-08
+ORD10539,2025-08-04,CUST0285,South,Sports & Fitness,Yoga Mat,1,699.0,0.2,UPI,559.2,2025-08
+ORD10540,2025-08-05,CUST0339,South,Fashion,Running Shoes,1,1899.0,0.0,Credit Card,1899.0,2025-08
+ORD10541,2025-08-05,CUST0027,West,Fashion,Running Shoes,2,1899.0,0.2,UPI,3038.4,2025-08
+ORD10542,2025-08-05,CUST0390,West,Beauty & Personal Care,Perfume,3,899.0,0.15,UPI,2292.45,2025-08
+ORD10543,2025-08-05,CUST0180,East,Fashion,Women's Kurti,1,799.0,0.0,UPI,799.0,2025-08
+ORD10544,2025-08-05,CUST0085,North,Electronics,Bluetooth Speaker,1,1999.0,0.1,UPI,1799.1,2025-08
+ORD10545,2025-08-05,CUST0345,West,Fashion,Running Shoes,1,1899.0,0.0,UPI,1899.0,2025-08
+ORD10546,2025-08-06,CUST0317,South,Electronics,Bluetooth Speaker,2,1999.0,0.1,UPI,3598.2,2025-08
+ORD10547,2025-08-06,CUST0341,South,Beauty & Personal Care,Hair Dryer,1,1199.0,0.1,UPI,1079.1,2025-08
+ORD10548,2025-08-06,CUST0351,South,Beauty & Personal Care,Trimmer,1,1499.0,0.1,Credit Card,1349.1,2025-08
+ORD10549,2025-08-06,CUST0100,North,Sports & Fitness,Football,5,599.0,0.0,UPI,2995.0,2025-08
+ORD10550,2025-08-06,CUST0277,North,Home & Kitchen,Bedsheet Set,2,999.0,0.2,UPI,1598.4,2025-08
+ORD10551,2025-08-08,CUST0144,East,Home & Kitchen,Bedsheet Set,2,999.0,0.0,UPI,1998.0,2025-08
+ORD10552,2025-08-08,CUST0172,East,Home & Kitchen,Mixer Grinder,3,2799.0,0.05,UPI,7977.15,2025-08
+ORD10553,2025-08-08,CUST0040,West,Beauty & Personal Care,Face Wash,2,249.0,0.2,UPI,398.4,2025-08
+ORD10554,2025-08-08,CUST0379,South,Fashion,Men's Cotton T-Shirt,1,499.0,0.0,Debit Card,499.0,2025-08
+ORD10555,2025-08-08,CUST0251,West,Beauty & Personal Care,Hair Dryer,1,1199.0,0.0,UPI,1199.0,2025-08
+ORD10556,2025-08-08,CUST0129,East,Electronics,Smart Watch,3,2999.0,0.1,UPI,8097.3,2025-08
+ORD10557,2025-08-08,CUST0316,West,Home & Kitchen,Steel Water Bottle,3,399.0,0.1,Cash on Delivery,1077.3,2025-08
+ORD10558,2025-08-09,CUST0168,West,Beauty & Personal Care,Hair Dryer,2,1199.0,0.0,UPI,2398.0,2025-08
+ORD10559,2025-08-09,CUST0275,West,Fashion,Denim Jeans,2,1299.0,0.1,Debit Card,2338.2,2025-08
+ORD10560,2025-08-09,CUST0384,West,Sports & Fitness,Dumbbell Set,4,1599.0,0.0,Net Banking,6396.0,2025-08
+ORD10561,2025-08-09,CUST0163,South,Beauty & Personal Care,Hair Dryer,3,1199.0,0.15,UPI,3057.45,2025-08
+ORD10562,2025-08-09,CUST0195,South,Fashion,Men's Cotton T-Shirt,3,499.0,0.1,UPI,1347.3,2025-08
+ORD10563,2025-08-10,CUST0417,South,Fashion,Women's Kurti,3,799.0,0.0,Cash on Delivery,2397.0,2025-08
+ORD10564,2025-08-10,CUST0344,North,Books,Data Science Handbook,1,799.0,0.15,Debit Card,679.15,2025-08
+ORD10565,2025-08-11,CUST0331,North,Home & Kitchen,Steel Water Bottle,3,399.0,0.0,Credit Card,1197.0,2025-08
+ORD10566,2025-08-12,CUST0261,South,Sports & Fitness,Dumbbell Set,1,1599.0,0.15,UPI,1359.15,2025-08
+ORD10567,2025-08-12,CUST0272,East,Home & Kitchen,Mixer Grinder,3,2799.0,0.1,UPI,7557.3,2025-08
+ORD10568,2025-08-12,CUST0112,West,Fashion,Denim Jeans,1,1299.0,0.05,Debit Card,1234.05,2025-08
+ORD10569,2025-08-13,CUST0088,North,Home & Kitchen,Storage Containers,3,549.0,0.1,Debit Card,1482.3,2025-08
+ORD10570,2025-08-13,CUST0075,East,Electronics,USB-C Charger,1,599.0,0.0,UPI,599.0,2025-08
+ORD10571,2025-08-14,CUST0172,North,Books,Data Science Handbook,1,799.0,0.1,Cash on Delivery,719.1,2025-08
+ORD10572,2025-08-15,CUST0176,North,Beauty & Personal Care,Perfume,2,899.0,0.05,UPI,1708.1,2025-08
+ORD10573,2025-08-15,CUST0413,West,Fashion,Running Shoes,4,1899.0,0.0,Cash on Delivery,7596.0,2025-08
+ORD10574,2025-08-15,CUST0316,West,Fashion,Running Shoes,2,1899.0,0.1,Credit Card,3418.2,2025-08
+ORD10575,2025-08-15,CUST0045,East,Fashion,Men's Cotton T-Shirt,2,499.0,0.0,Cash on Delivery,998.0,2025-08
+ORD10576,2025-08-16,CUST0030,South,Electronics,Bluetooth Speaker,4,1999.0,0.0,UPI,7996.0,2025-08
+ORD10577,2025-08-16,CUST0120,South,Beauty & Personal Care,Face Wash,2,249.0,0.1,Net Banking,448.2,2025-08
+ORD10578,2025-08-16,CUST0229,South,Fashion,Denim Jeans,5,1299.0,0.0,UPI,6495.0,2025-08
+ORD10579,2025-08-16,CUST0172,East,Home & Kitchen,Non-stick Frying Pan,3,899.0,0.0,UPI,2697.0,2025-08
+ORD10580,2025-08-16,CUST0133,West,Books,Python Programming Guide,1,599.0,0.1,UPI,539.1,2025-08
+ORD10581,2025-08-18,CUST0069,North,Books,Data Science Handbook,1,799.0,0.05,UPI,759.05,2025-08
+ORD10582,2025-08-18,CUST0146,South,Beauty & Personal Care,Moisturiser,2,349.0,0.1,UPI,628.2,2025-08
+ORD10583,2025-08-18,CUST0083,East,Books,Data Science Handbook,3,799.0,0.05,Net Banking,2277.15,2025-08
+ORD10584,2025-08-18,CUST0057,South,Books,Exam Preparation Book,5,449.0,0.15,Debit Card,1908.25,2025-08
+ORD10585,2025-08-20,CUST0199,North,Electronics,Wireless Earbuds,2,1499.0,0.1,UPI,2698.2,2025-08
+ORD10586,2025-08-20,CUST0183,West,Fashion,Running Shoes,2,1899.0,0.0,UPI,3798.0,2025-08
+ORD10587,2025-08-20,CUST0198,South,Sports & Fitness,Football,3,599.0,0.15,UPI,1527.45,2025-08
+ORD10588,2025-08-21,CUST0274,East,Electronics,USB-C Charger,1,599.0,0.2,Credit Card,479.2,2025-08
+ORD10589,2025-08-21,CUST0292,North,Electronics,Wireless Earbuds,1,1499.0,0.2,Cash on Delivery,1199.2,2025-08
+ORD10590,2025-08-22,CUST0012,West,Books,Novel (Paperback),4,299.0,0.05,UPI,1136.2,2025-08
+ORD10591,2025-08-22,CUST0218,South,Electronics,Wireless Earbuds,3,1499.0,0.0,UPI,4497.0,2025-08
+ORD10592,2025-08-23,CUST0373,North,Beauty & Personal Care,Hair Dryer,1,1199.0,0.05,Debit Card,1139.05,2025-08
+ORD10593,2025-08-23,CUST0198,East,Home & Kitchen,Steel Water Bottle,3,399.0,0.15,Net Banking,1017.45,2025-08
+ORD10594,2025-08-23,CUST0316,South,Fashion,Denim Jeans,4,1299.0,0.05,Debit Card,4936.2,2025-08
+ORD10595,2025-08-24,CUST0274,West,Home & Kitchen,Steel Water Bottle,3,399.0,0.15,Net Banking,1017.45,2025-08
+ORD10596,2025-08-24,CUST0315,East,Electronics,Smart Watch,3,2999.0,0.1,UPI,8097.3,2025-08
+ORD10597,2025-08-25,CUST0394,South,Electronics,Bluetooth Speaker,1,1999.0,0.05,Credit Card,1899.05,2025-08
+ORD10598,2025-08-25,CUST0096,South,Electronics,USB-C Charger,2,599.0,0.0,UPI,1198.0,2025-08
+ORD10599,2025-08-26,CUST0041,East,Fashion,Women's Kurti,4,799.0,0.1,Cash on Delivery,2876.4,2025-08
+ORD10600,2025-08-27,CUST0207,North,Electronics,Smart Watch,2,2999.0,0.0,Net Banking,5998.0,2025-08
+ORD10601,2025-08-28,CUST0118,East,Electronics,Wireless Earbuds,3,1499.0,0.1,Net Banking,4047.3,2025-08
+ORD10602,2025-08-28,CUST0321,South,Sports & Fitness,Football,2,599.0,0.1,UPI,1078.2,2025-08
+ORD10603,2025-08-28,CUST0235,West,Sports & Fitness,Dumbbell Set,2,1599.0,0.0,Credit Card,3198.0,2025-08
+ORD10604,2025-08-28,CUST0091,West,Electronics,Bluetooth Speaker,4,1999.0,0.0,Credit Card,7996.0,2025-08
+ORD10605,2025-08-28,CUST0304,South,Electronics,Power Bank 10000mAh,2,899.0,0.0,UPI,1798.0,2025-08
+ORD10606,2025-09-01,CUST0060,North,Electronics,Wireless Earbuds,1,1499.0,0.15,Net Banking,1274.15,2025-09
+ORD10607,2025-09-01,CUST0299,North,Books,Novel (Paperback),3,299.0,0.0,Credit Card,897.0,2025-09
+ORD10608,2025-09-02,CUST0057,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.1,UPI,809.1,2025-09
+ORD10609,2025-09-02,CUST0328,West,Beauty & Personal Care,Perfume,1,899.0,0.0,Cash on Delivery,899.0,2025-09
+ORD10610,2025-09-03,CUST0277,West,Fashion,Denim Jeans,2,1299.0,0.1,Cash on Delivery,2338.2,2025-09
+ORD10611,2025-09-03,CUST0195,North,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.0,Cash on Delivery,1798.0,2025-09
+ORD10612,2025-09-03,CUST0155,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.1,Cash on Delivery,809.1,2025-09
+ORD10613,2025-09-04,CUST0229,South,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.1,Cash on Delivery,809.1,2025-09
+ORD10614,2025-09-05,CUST0322,North,Electronics,Bluetooth Speaker,3,1999.0,0.0,UPI,5997.0,2025-09
+ORD10615,2025-09-05,CUST0044,North,Electronics,Smart Watch,5,2999.0,0.0,Cash on Delivery,14995.0,2025-09
+ORD10616,2025-09-05,CUST0189,South,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.2,UPI,719.2,2025-09
+ORD10617,2025-09-05,CUST0409,North,Sports & Fitness,Skipping Rope,1,199.0,0.05,Debit Card,189.05,2025-09
+ORD10618,2025-09-06,CUST0183,East,Beauty & Personal Care,Trimmer,1,1499.0,0.0,Net Banking,1499.0,2025-09
+ORD10619,2025-09-06,CUST0325,South,Home & Kitchen,Bedsheet Set,3,999.0,0.05,Net Banking,2847.15,2025-09
+ORD10620,2025-09-06,CUST0031,East,Home & Kitchen,Storage Containers,3,549.0,0.1,UPI,1482.3,2025-09
+ORD10621,2025-09-06,CUST0126,South,Sports & Fitness,Football,2,599.0,0.1,UPI,1078.2,2025-09
+ORD10622,2025-09-06,CUST0030,North,Sports & Fitness,Dumbbell Set,5,1599.0,0.1,Cash on Delivery,7195.5,2025-09
+ORD10623,2025-09-07,CUST0251,South,Beauty & Personal Care,Hair Dryer,2,1199.0,0.0,Cash on Delivery,2398.0,2025-09
+ORD10624,2025-09-07,CUST0267,South,Electronics,Smart Watch,1,2999.0,0.1,Net Banking,2699.1,2025-09
+ORD10625,2025-09-07,CUST0228,South,Beauty & Personal Care,Trimmer,2,1499.0,0.1,Debit Card,2698.2,2025-09
+ORD10626,2025-09-07,CUST0101,South,Electronics,Smart Watch,3,2999.0,0.1,Net Banking,8097.3,2025-09
+ORD10627,2025-09-08,CUST0213,East,Home & Kitchen,Non-stick Frying Pan,5,899.0,0.2,Debit Card,3596.0,2025-09
+ORD10628,2025-09-08,CUST0174,South,Home & Kitchen,Mixer Grinder,2,2799.0,0.15,UPI,4758.3,2025-09
+ORD10629,2025-09-09,CUST0292,East,Fashion,Denim Jeans,1,1299.0,0.1,Credit Card,1169.1,2025-09
+ORD10630,2025-09-09,CUST0056,North,Electronics,Wireless Earbuds,1,1499.0,0.05,Cash on Delivery,1424.05,2025-09
+ORD10631,2025-09-10,CUST0017,South,Fashion,Running Shoes,1,1899.0,0.0,Cash on Delivery,1899.0,2025-09
+ORD10632,2025-09-10,CUST0086,North,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.15,UPI,1528.3,2025-09
+ORD10633,2025-09-10,CUST0175,North,Fashion,Denim Jeans,1,1299.0,0.15,UPI,1104.15,2025-09
+ORD10634,2025-09-10,CUST0033,South,Sports & Fitness,Skipping Rope,5,199.0,0.15,UPI,845.75,2025-09
+ORD10635,2025-09-10,CUST0196,North,Electronics,Wireless Earbuds,3,1499.0,0.1,Cash on Delivery,4047.3,2025-09
+ORD10636,2025-09-11,CUST0086,West,Fashion,Denim Jeans,2,1299.0,0.0,Net Banking,2598.0,2025-09
+ORD10637,2025-09-11,CUST0109,West,Fashion,Men's Cotton T-Shirt,1,499.0,0.0,Credit Card,499.0,2025-09
+ORD10638,2025-09-11,CUST0355,North,Fashion,Running Shoes,4,1899.0,0.0,Debit Card,7596.0,2025-09
+ORD10639,2025-09-11,CUST0143,North,Books,Data Science Handbook,1,799.0,0.15,Cash on Delivery,679.15,2025-09
+ORD10640,2025-09-12,CUST0222,West,Fashion,Men's Cotton T-Shirt,1,499.0,0.2,UPI,399.2,2025-09
+ORD10641,2025-09-12,CUST0345,East,Sports & Fitness,Football,1,599.0,0.0,UPI,599.0,2025-09
+ORD10642,2025-09-12,CUST0173,South,Beauty & Personal Care,Face Wash,5,249.0,0.0,Net Banking,1245.0,2025-09
+ORD10643,2025-09-12,CUST0234,East,Sports & Fitness,Dumbbell Set,1,1599.0,0.1,Cash on Delivery,1439.1,2025-09
+ORD10644,2025-09-12,CUST0311,South,Fashion,Men's Cotton T-Shirt,3,499.0,0.1,Cash on Delivery,1347.3,2025-09
+ORD10645,2025-09-13,CUST0308,West,Electronics,USB-C Charger,2,599.0,0.0,UPI,1198.0,2025-09
+ORD10646,2025-09-13,CUST0086,North,Beauty & Personal Care,Face Wash,5,249.0,0.0,Cash on Delivery,1245.0,2025-09
+ORD10647,2025-09-13,CUST0286,East,Sports & Fitness,Yoga Mat,1,699.0,0.0,Debit Card,699.0,2025-09
+ORD10648,2025-09-14,CUST0056,North,Fashion,Running Shoes,1,1899.0,0.0,UPI,1899.0,2025-09
+ORD10649,2025-09-15,CUST0111,North,Electronics,Wireless Earbuds,5,1499.0,0.1,UPI,6745.5,2025-09
+ORD10650,2025-09-15,CUST0261,West,Sports & Fitness,Cricket Bat,1,1299.0,0.1,UPI,1169.1,2025-09
+ORD10651,2025-09-16,CUST0287,South,Fashion,Women's Kurti,3,799.0,0.1,Credit Card,2157.3,2025-09
+ORD10652,2025-09-16,CUST0283,East,Electronics,Smart Watch,3,2999.0,0.1,UPI,8097.3,2025-09
+ORD10653,2025-09-16,CUST0070,South,Books,Data Science Handbook,2,799.0,0.15,Credit Card,1358.3,2025-09
+ORD10654,2025-09-17,CUST0353,West,Fashion,Running Shoes,1,1899.0,0.0,Debit Card,1899.0,2025-09
+ORD10655,2025-09-17,CUST0212,West,Electronics,Smart Watch,5,2999.0,0.2,Debit Card,11996.0,2025-09
+ORD10656,2025-09-18,CUST0304,East,Electronics,Power Bank 10000mAh,2,899.0,0.2,UPI,1438.4,2025-09
+ORD10657,2025-09-18,CUST0136,West,Electronics,Power Bank 10000mAh,4,899.0,0.1,Credit Card,3236.4,2025-09
+ORD10658,2025-09-19,CUST0251,West,Sports & Fitness,Cricket Bat,1,1299.0,0.0,UPI,1299.0,2025-09
+ORD10659,2025-09-19,CUST0107,East,Fashion,Leather Wallet,4,699.0,0.15,Credit Card,2376.6,2025-09
+ORD10660,2025-09-19,CUST0102,South,Books,Exam Preparation Book,3,449.0,0.15,UPI,1144.95,2025-09
+ORD10661,2025-09-20,CUST0327,South,Electronics,Wireless Earbuds,1,1499.0,0.05,UPI,1424.05,2025-09
+ORD10662,2025-09-20,CUST0287,South,Home & Kitchen,Storage Containers,2,549.0,0.15,Credit Card,933.3,2025-09
+ORD10663,2025-09-20,CUST0241,South,Electronics,Smart Watch,4,2999.0,0.0,UPI,11996.0,2025-09
+ORD10664,2025-09-21,CUST0050,South,Sports & Fitness,Football,3,599.0,0.1,Debit Card,1617.3,2025-09
+ORD10665,2025-09-21,CUST0065,North,Fashion,Denim Jeans,1,1299.0,0.05,Credit Card,1234.05,2025-09
+ORD10667,2025-09-22,CUST0369,South,Books,Exam Preparation Book,1,449.0,0.0,UPI,449.0,2025-09
+ORD10668,2025-09-22,CUST0066,West,Electronics,Power Bank 10000mAh,1,899.0,0.2,Cash on Delivery,719.2,2025-09
+ORD10669,2025-09-23,CUST0198,North,Books,Python Programming Guide,4,599.0,0.0,Debit Card,2396.0,2025-09
+ORD10670,2025-09-23,CUST0216,East,Books,Novel (Paperback),1,299.0,0.2,UPI,239.2,2025-09
+ORD10671,2025-09-24,CUST0376,North,Beauty & Personal Care,Perfume,1,899.0,0.1,UPI,809.1,2025-09
+ORD10672,2025-09-24,CUST0165,West,Electronics,Power Bank 10000mAh,5,899.0,0.15,Credit Card,3820.75,2025-09
+ORD10673,2025-09-24,CUST0063,East,Home & Kitchen,Steel Water Bottle,1,399.0,0.1,UPI,359.1,2025-09
+ORD10674,2025-09-25,CUST0153,North,Electronics,Smart Watch,5,2999.0,0.0,UPI,14995.0,2025-09
+ORD10675,2025-09-25,CUST0249,North,Fashion,Denim Jeans,1,1299.0,0.1,UPI,1169.1,2025-09
+ORD10676,2025-09-25,CUST0253,West,Home & Kitchen,Steel Water Bottle,2,399.0,0.0,Credit Card,798.0,2025-09
+ORD10677,2025-09-25,CUST0107,North,Fashion,Denim Jeans,4,1299.0,0.0,Cash on Delivery,5196.0,2025-09
+ORD10678,2025-09-26,CUST0176,West,Electronics,Power Bank 10000mAh,1,899.0,0.1,Debit Card,809.1,2025-09
+ORD10679,2025-09-26,CUST0316,East,Electronics,Power Bank 10000mAh,1,899.0,0.0,Credit Card,899.0,2025-09
+ORD10680,2025-09-26,CUST0290,North,Home & Kitchen,Bedsheet Set,3,999.0,0.1,Net Banking,2697.3,2025-09
+ORD10681,2025-09-27,CUST0213,East,Beauty & Personal Care,Trimmer,1,1499.0,0.05,UPI,1424.05,2025-09
+ORD10682,2025-09-27,CUST0225,East,Sports & Fitness,Cricket Bat,2,1299.0,0.15,Debit Card,2208.3,2025-09
+ORD10683,2025-09-27,CUST0041,West,Books,Novel (Paperback),2,299.0,0.1,Cash on Delivery,538.2,2025-09
+ORD10684,2025-09-28,CUST0163,Unknown,Books,Children's Story Book,1,199.0,0.15,UPI,169.15,2025-09
+ORD10685,2025-09-28,CUST0298,North,Electronics,Smart Watch,4,2999.0,0.05,UPI,11396.2,2025-09
+ORD10686,2025-10-01,CUST0280,North,Books,Exam Preparation Book,1,449.0,0.2,UPI,359.2,2025-10
+ORD10687,2025-10-01,CUST0148,East,Sports & Fitness,Cricket Bat,1,1299.0,0.0,Net Banking,1299.0,2025-10
+ORD10688,2025-10-01,CUST0045,South,Sports & Fitness,Dumbbell Set,2,1599.0,0.0,Cash on Delivery,3198.0,2025-10
+ORD10689,2025-10-01,CUST0352,South,Beauty & Personal Care,Moisturiser,5,349.0,0.1,Cash on Delivery,1570.5,2025-10
+ORD10690,2025-10-01,CUST0280,North,Electronics,Smart Watch,2,2999.0,0.2,Cash on Delivery,4798.4,2025-10
+ORD10691,2025-10-01,CUST0134,North,Beauty & Personal Care,Hair Dryer,1,1199.0,0.15,Net Banking,1019.15,2025-10
+ORD10692,2025-10-02,CUST0112,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.2,Net Banking,719.2,2025-10
+ORD10693,2025-10-02,CUST0375,West,Fashion,Men's Cotton T-Shirt,5,499.0,0.05,UPI,2370.25,2025-10
+ORD10694,2025-10-02,CUST0060,South,Electronics,Smart Watch,2,2999.0,0.0,UPI,5998.0,2025-10
+ORD10696,2025-10-02,CUST0323,North,Home & Kitchen,Steel Water Bottle,4,399.0,0.0,Credit Card,1596.0,2025-10
+ORD10697,2025-10-02,CUST0115,East,Books,Data Science Handbook,2,799.0,0.15,UPI,1358.3,2025-10
+ORD10698,2025-10-02,CUST0142,East,Books,Exam Preparation Book,1,449.0,0.0,UPI,449.0,2025-10
+ORD10699,2025-10-02,CUST0029,East,Electronics,Bluetooth Speaker,2,1999.0,0.2,Cash on Delivery,3198.4,2025-10
+ORD10700,2025-10-02,CUST0219,East,Fashion,Men's Cotton T-Shirt,1,499.0,0.1,UPI,449.1,2025-10
+ORD10701,2025-10-02,CUST0277,South,Sports & Fitness,Cricket Bat,2,1299.0,0.15,Net Banking,2208.3,2025-10
+ORD10702,2025-10-03,CUST0125,East,Home & Kitchen,Steel Water Bottle,4,399.0,0.2,UPI,1276.8,2025-10
+ORD10703,2025-10-03,CUST0360,North,Books,Children's Story Book,2,199.0,0.1,UPI,358.2,2025-10
+ORD10704,2025-10-03,CUST0156,West,Electronics,USB-C Charger,2,599.0,0.1,Debit Card,1078.2,2025-10
+ORD10705,2025-10-03,CUST0158,West,Home & Kitchen,Steel Water Bottle,1,399.0,0.0,Net Banking,399.0,2025-10
+ORD10706,2025-10-04,CUST0136,North,Home & Kitchen,Bedsheet Set,3,999.0,0.1,UPI,2697.3,2025-10
+ORD10707,2025-10-04,CUST0166,South,Electronics,USB-C Charger,1,599.0,0.05,UPI,569.05,2025-10
+ORD10708,2025-10-05,CUST0197,East,Electronics,Bluetooth Speaker,1,1999.0,0.15,Net Banking,1699.15,2025-10
+ORD10709,2025-10-05,CUST0107,South,Fashion,Running Shoes,3,1899.0,0.0,Net Banking,5697.0,2025-10
+ORD10710,2025-10-05,CUST0249,North,Fashion,Men's Cotton T-Shirt,4,499.0,0.0,UPI,1996.0,2025-10
+ORD10711,2025-10-05,CUST0237,South,Electronics,Smart Watch,1,2999.0,0.0,Cash on Delivery,2999.0,2025-10
+ORD10712,2025-10-05,CUST0007,South,Fashion,Women's Kurti,2,799.0,0.0,UPI,1598.0,2025-10
+ORD10713,2025-10-05,CUST0222,South,Home & Kitchen,Steel Water Bottle,2,399.0,0.05,Credit Card,758.1,2025-10
+ORD10714,2025-10-06,CUST0083,North,Sports & Fitness,Yoga Mat,3,699.0,0.1,UPI,1887.3,2025-10
+ORD10715,2025-10-06,CUST0389,South,Electronics,Bluetooth Speaker,1,1999.0,0.1,UPI,1799.1,2025-10
+ORD10716,2025-10-06,CUST0039,South,Home & Kitchen,Mixer Grinder,4,2799.0,0.05,Credit Card,10636.2,2025-10
+ORD10717,2025-10-06,CUST0386,South,Home & Kitchen,Storage Containers,1,549.0,0.15,UPI,466.65,2025-10
+ORD10719,2025-10-07,CUST0094,South,Books,Data Science Handbook,5,799.0,0.15,UPI,3395.75,2025-10
+ORD10720,2025-10-07,CUST0068,East,Sports & Fitness,Cricket Bat,1,1299.0,0.15,UPI,1104.15,2025-10
+ORD10721,2025-10-07,CUST0348,North,Books,Exam Preparation Book,1,449.0,0.1,Debit Card,404.1,2025-10
+ORD10722,2025-10-08,CUST0073,South,Books,Exam Preparation Book,1,449.0,0.1,Cash on Delivery,404.1,2025-10
+ORD10723,2025-10-08,CUST0020,North,Books,Python Programming Guide,2,599.0,0.0,UPI,1198.0,2025-10
+ORD10724,2025-10-08,CUST0170,West,Fashion,Running Shoes,2,1899.0,0.0,Debit Card,3798.0,2025-10
+ORD10725,2025-10-08,CUST0034,West,Fashion,Running Shoes,3,1899.0,0.0,Credit Card,5697.0,2025-10
+ORD10726,2025-10-08,CUST0415,North,Electronics,Smart Watch,3,2999.0,0.1,UPI,8097.3,2025-10
+ORD10727,2025-10-09,CUST0355,South,Books,Novel (Paperback),2,299.0,0.0,Cash on Delivery,598.0,2025-10
+ORD10728,2025-10-09,CUST0071,West,Fashion,Women's Kurti,2,799.0,0.05,Cash on Delivery,1518.1,2025-10
+ORD10729,2025-10-09,CUST0258,West,Sports & Fitness,Football,1,599.0,0.2,UPI,479.2,2025-10
+ORD10730,2025-10-09,CUST0258,North,Books,Children's Story Book,1,199.0,0.2,Cash on Delivery,159.2,2025-10
+ORD10731,2025-10-09,CUST0174,West,Fashion,Running Shoes,1,1899.0,0.1,Cash on Delivery,1709.1,2025-10
+ORD10732,2025-10-10,CUST0203,South,Fashion,Women's Kurti,1,799.0,0.2,Debit Card,639.2,2025-10
+ORD10733,2025-10-10,CUST0126,North,Home & Kitchen,Bedsheet Set,3,999.0,0.0,UPI,2997.0,2025-10
+ORD10734,2025-10-10,CUST0407,North,Books,Data Science Handbook,4,799.0,0.05,Debit Card,3036.2,2025-10
+ORD10735,2025-10-10,CUST0252,West,Sports & Fitness,Dumbbell Set,1,1599.0,0.2,UPI,1279.2,2025-10
+ORD10736,2025-10-10,CUST0220,North,Beauty & Personal Care,Perfume,2,899.0,0.0,Cash on Delivery,1798.0,2025-10
+ORD10737,2025-10-10,CUST0418,West,Electronics,Wireless Earbuds,3,1499.0,0.2,Debit Card,3597.6,2025-10
+ORD10738,2025-10-11,CUST0124,South,Sports & Fitness,Dumbbell Set,2,1599.0,0.0,Debit Card,3198.0,2025-10
+ORD10739,2025-10-11,CUST0097,North,Books,Data Science Handbook,1,799.0,0.0,UPI,799.0,2025-10
+ORD10740,2025-10-12,CUST0252,South,Home & Kitchen,Steel Water Bottle,3,399.0,0.1,Net Banking,1077.3,2025-10
+ORD10741,2025-10-13,CUST0181,East,Sports & Fitness,Cricket Bat,3,1299.0,0.2,Credit Card,3117.6,2025-10
+ORD10742,2025-10-13,CUST0074,East,Beauty & Personal Care,Moisturiser,1,349.0,0.2,Net Banking,279.2,2025-10
+ORD10743,2025-10-14,CUST0136,North,Books,Novel (Paperback),1,299.0,0.0,Credit Card,299.0,2025-10
+ORD10744,2025-10-14,CUST0393,East,Electronics,Smart Watch,3,2999.0,0.2,Debit Card,7197.6,2025-10
+ORD10745,2025-10-14,CUST0012,West,Home & Kitchen,Storage Containers,2,549.0,0.0,UPI,1098.0,2025-10
+ORD10746,2025-10-14,CUST0059,South,Electronics,Bluetooth Speaker,1,1999.0,0.05,Credit Card,1899.05,2025-10
+ORD10747,2025-10-14,CUST0287,South,Fashion,Denim Jeans,1,1299.0,0.0,UPI,1299.0,2025-10
+ORD10748,2025-10-14,CUST0385,South,Home & Kitchen,Steel Water Bottle,1,399.0,0.0,UPI,399.0,2025-10
+ORD10749,2025-10-15,CUST0096,East,Beauty & Personal Care,Perfume,3,899.0,0.1,UPI,2427.3,2025-10
+ORD10750,2025-10-16,CUST0253,South,Electronics,Bluetooth Speaker,1,1999.0,0.2,UPI,1599.2,2025-10
+ORD10751,2025-10-16,CUST0340,East,Home & Kitchen,Bedsheet Set,2,999.0,0.05,UPI,1898.1,2025-10
+ORD10752,2025-10-16,CUST0054,South,Beauty & Personal Care,Trimmer,1,1499.0,0.0,UPI,1499.0,2025-10
+ORD10753,2025-10-17,CUST0121,North,Fashion,Men's Cotton T-Shirt,2,499.0,0.2,Credit Card,798.4,2025-10
+ORD10754,2025-10-17,CUST0262,South,Beauty & Personal Care,Hair Dryer,3,1199.0,0.15,Debit Card,3057.45,2025-10
+ORD10755,2025-10-17,CUST0196,South,Electronics,Power Bank 10000mAh,1,899.0,0.0,Net Banking,899.0,2025-10
+ORD10756,2025-10-17,CUST0165,South,Sports & Fitness,Dumbbell Set,2,1599.0,0.1,Credit Card,2878.2,2025-10
+ORD10757,2025-10-17,CUST0284,South,Books,Data Science Handbook,4,799.0,0.0,Net Banking,3196.0,2025-10
+ORD10758,2025-10-18,CUST0390,South,Sports & Fitness,Yoga Mat,5,699.0,0.2,UPI,2796.0,2025-10
+ORD10759,2025-10-18,CUST0124,West,Electronics,Wireless Earbuds,3,1499.0,0.1,Cash on Delivery,4047.3,2025-10
+ORD10760,2025-10-18,CUST0227,South,Electronics,Power Bank 10000mAh,2,899.0,0.1,Cash on Delivery,1618.2,2025-10
+ORD10761,2025-10-18,CUST0061,West,Books,Python Programming Guide,2,599.0,0.0,UPI,1198.0,2025-10
+ORD10762,2025-10-19,CUST0376,East,Beauty & Personal Care,Trimmer,3,1499.0,0.0,UPI,4497.0,2025-10
+ORD10763,2025-10-19,CUST0085,West,Books,Novel (Paperback),1,299.0,0.1,Cash on Delivery,269.1,2025-10
+ORD10764,2025-10-19,CUST0195,North,Electronics,Smart Watch,1,2999.0,0.0,Debit Card,2999.0,2025-10
+ORD10765,2025-10-19,CUST0049,North,Fashion,Leather Wallet,1,699.0,0.1,UPI,629.1,2025-10
+ORD10766,2025-10-19,CUST0165,North,Books,Exam Preparation Book,3,449.0,0.1,UPI,1212.3,2025-10
+ORD10767,2025-10-19,CUST0040,North,Home & Kitchen,Mixer Grinder,1,2799.0,0.1,Credit Card,2519.1,2025-10
+ORD10768,2025-10-20,CUST0233,East,Fashion,Denim Jeans,2,1299.0,0.15,Net Banking,2208.3,2025-10
+ORD10769,2025-10-20,CUST0141,North,Electronics,Smart Watch,1,2999.0,0.1,UPI,2699.1,2025-10
+ORD10770,2025-10-20,CUST0047,South,Fashion,Leather Wallet,2,699.0,0.0,UPI,1398.0,2025-10
+ORD10771,2025-10-22,CUST0265,East,Electronics,Wireless Earbuds,3,1499.0,0.15,Cash on Delivery,3822.45,2025-10
+ORD10772,2025-10-22,CUST0392,South,Beauty & Personal Care,Trimmer,1,1499.0,0.0,UPI,1499.0,2025-10
+ORD10773,2025-10-22,CUST0027,East,Beauty & Personal Care,Perfume,4,899.0,0.0,Credit Card,3596.0,2025-10
+ORD10774,2025-10-22,CUST0233,South,Beauty & Personal Care,Perfume,1,899.0,0.15,UPI,764.15,2025-10
+ORD10775,2025-10-23,CUST0206,South,Fashion,Denim Jeans,5,1299.0,0.0,Credit Card,6495.0,2025-10
+ORD10776,2025-10-23,CUST0419,West,Books,Children's Story Book,3,199.0,0.15,Debit Card,507.45,2025-10
+ORD10777,2025-10-24,CUST0192,North,Beauty & Personal Care,Face Wash,2,249.0,0.1,Debit Card,448.2,2025-10
+ORD10778,2025-10-25,CUST0263,North,Fashion,Leather Wallet,3,699.0,0.05,Credit Card,1992.15,2025-10
+ORD10779,2025-10-25,CUST0355,West,Books,Python Programming Guide,3,599.0,0.0,Credit Card,1797.0,2025-10
+ORD10780,2025-10-25,CUST0325,South,Books,Data Science Handbook,1,799.0,0.0,UPI,799.0,2025-10
+ORD10781,2025-10-25,CUST0080,East,Fashion,Denim Jeans,5,1299.0,0.1,Debit Card,5845.5,2025-10
+ORD10782,2025-10-26,CUST0319,South,Home & Kitchen,Mixer Grinder,1,2799.0,0.0,Debit Card,2799.0,2025-10
+ORD10783,2025-10-26,CUST0307,South,Books,Python Programming Guide,1,599.0,0.1,Credit Card,539.1,2025-10
+ORD10784,2025-10-26,CUST0097,South,Books,Exam Preparation Book,5,449.0,0.15,UPI,1908.25,2025-10
+ORD10785,2025-10-27,CUST0278,North,Fashion,Men's Cotton T-Shirt,1,499.0,0.15,Credit Card,424.15,2025-10
+ORD10786,2025-10-27,CUST0122,South,Fashion,Leather Wallet,3,699.0,0.1,UPI,1887.3,2025-10
+ORD10787,2025-10-28,CUST0203,West,Electronics,USB-C Charger,3,599.0,0.0,Cash on Delivery,1797.0,2025-10
+ORD10788,2025-10-28,CUST0358,South,Home & Kitchen,Bedsheet Set,3,999.0,0.0,UPI,2997.0,2025-10
+ORD10789,2025-10-28,CUST0240,North,Fashion,Leather Wallet,2,699.0,0.0,Cash on Delivery,1398.0,2025-10
+ORD10790,2025-10-28,CUST0197,North,Fashion,Running Shoes,2,1899.0,0.15,UPI,3228.3,2025-10
+ORD10791,2025-10-28,CUST0408,West,Fashion,Denim Jeans,4,1299.0,0.0,Net Banking,5196.0,2025-10
+ORD10792,2025-11-01,CUST0131,West,Home & Kitchen,Steel Water Bottle,1,399.0,0.05,Credit Card,379.05,2025-11
+ORD10793,2025-11-01,CUST0022,East,Electronics,USB-C Charger,3,599.0,0.0,UPI,1797.0,2025-11
+ORD10794,2025-11-01,CUST0254,West,Fashion,Women's Kurti,2,799.0,0.15,Debit Card,1358.3,2025-11
+ORD10795,2025-11-01,CUST0395,West,Fashion,Leather Wallet,1,699.0,0.1,Credit Card,629.1,2025-11
+ORD10796,2025-11-02,CUST0100,West,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.1,UPI,809.1,2025-11
+ORD10797,2025-11-03,CUST0050,West,Fashion,Leather Wallet,2,699.0,0.2,UPI,1118.4,2025-11
+ORD10798,2025-11-03,CUST0324,South,Electronics,Power Bank 10000mAh,3,899.0,0.05,UPI,2562.15,2025-11
+ORD10799,2025-11-03,CUST0089,South,Beauty & Personal Care,Face Wash,5,249.0,0.15,Credit Card,1058.25,2025-11
+ORD10800,2025-11-04,CUST0221,West,Beauty & Personal Care,Face Wash,4,249.0,0.1,UPI,896.4,2025-11
+ORD10801,2025-11-04,CUST0002,South,Electronics,Power Bank 10000mAh,1,899.0,0.0,UPI,899.0,2025-11
+ORD10802,2025-11-04,CUST0296,South,Electronics,Power Bank 10000mAh,1,899.0,0.05,Cash on Delivery,854.05,2025-11
+ORD10803,2025-11-04,CUST0186,East,Fashion,Men's Cotton T-Shirt,4,499.0,0.2,UPI,1596.8,2025-11
+ORD10804,2025-11-04,CUST0119,South,Beauty & Personal Care,Trimmer,4,1499.0,0.05,UPI,5696.2,2025-11
+ORD10805,2025-11-05,CUST0263,South,Sports & Fitness,Skipping Rope,3,199.0,0.15,Credit Card,507.45,2025-11
+ORD10806,2025-11-05,CUST0122,North,Home & Kitchen,Bedsheet Set,1,999.0,0.0,Net Banking,999.0,2025-11
+ORD10807,2025-11-06,CUST0250,South,Beauty & Personal Care,Face Wash,2,249.0,0.1,Credit Card,448.2,2025-11
+ORD10808,2025-11-06,CUST0064,South,Beauty & Personal Care,Face Wash,1,249.0,0.0,UPI,249.0,2025-11
+ORD10809,2025-11-06,CUST0278,South,Sports & Fitness,Cricket Bat,3,1299.0,0.1,Net Banking,3507.3,2025-11
+ORD10810,2025-11-07,CUST0358,North,Sports & Fitness,Yoga Mat,3,699.0,0.0,UPI,2097.0,2025-11
+ORD10811,2025-11-08,CUST0354,North,Sports & Fitness,Yoga Mat,1,699.0,0.1,UPI,629.1,2025-11
+ORD10812,2025-11-08,CUST0296,West,Fashion,Leather Wallet,2,699.0,0.1,Debit Card,1258.2,2025-11
+ORD10813,2025-11-08,CUST0327,North,Electronics,Bluetooth Speaker,2,1999.0,0.05,UPI,3798.1,2025-11
+ORD10814,2025-11-08,CUST0046,North,Fashion,Leather Wallet,1,699.0,0.1,Credit Card,629.1,2025-11
+ORD10815,2025-11-09,CUST0322,West,Sports & Fitness,Yoga Mat,2,699.0,0.0,UPI,1398.0,2025-11
+ORD10816,2025-11-10,CUST0091,West,Electronics,USB-C Charger,5,599.0,0.2,Debit Card,2396.0,2025-11
+ORD10817,2025-11-10,CUST0143,North,Home & Kitchen,Non-stick Frying Pan,3,899.0,0.15,Net Banking,2292.45,2025-11
+ORD10818,2025-11-10,CUST0221,South,Fashion,Denim Jeans,2,1299.0,0.1,Cash on Delivery,2338.2,2025-11
+ORD10819,2025-11-11,CUST0218,West,Sports & Fitness,Football,2,599.0,0.1,UPI,1078.2,2025-11
+ORD10820,2025-11-11,CUST0364,North,Electronics,Bluetooth Speaker,1,1999.0,0.0,UPI,1999.0,2025-11
+ORD10821,2025-11-11,CUST0164,East,Electronics,USB-C Charger,3,599.0,0.1,Credit Card,1617.3,2025-11
+ORD10822,2025-11-11,CUST0190,West,Electronics,Wireless Earbuds,3,1499.0,0.1,Debit Card,4047.3,2025-11
+ORD10823,2025-11-11,CUST0392,West,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.2,Debit Card,1438.4,2025-11
+ORD10824,2025-11-11,CUST0317,South,Electronics,USB-C Charger,2,599.0,0.0,Cash on Delivery,1198.0,2025-11
+ORD10825,2025-11-11,CUST0215,South,Home & Kitchen,Bedsheet Set,4,999.0,0.0,Cash on Delivery,3996.0,2025-11
+ORD10826,2025-11-12,CUST0281,South,Electronics,Smart Watch,1,2999.0,0.1,Net Banking,2699.1,2025-11
+ORD10827,2025-11-12,CUST0371,South,Fashion,Running Shoes,5,1899.0,0.05,Cash on Delivery,9020.25,2025-11
+ORD10828,2025-11-12,CUST0088,South,Fashion,Running Shoes,5,1899.0,0.2,UPI,7596.0,2025-11
+ORD10829,2025-11-13,CUST0199,South,Home & Kitchen,Non-stick Frying Pan,3,899.0,0.2,Debit Card,2157.6,2025-11
+ORD10830,2025-11-13,CUST0118,South,Fashion,Leather Wallet,1,699.0,0.15,Debit Card,594.15,2025-11
+ORD10831,2025-11-13,CUST0071,South,Beauty & Personal Care,Hair Dryer,2,1199.0,0.05,Cash on Delivery,2278.1,2025-11
+ORD10832,2025-11-13,CUST0306,East,Beauty & Personal Care,Perfume,1,899.0,0.0,UPI,899.0,2025-11
+ORD10833,2025-11-13,CUST0390,North,Sports & Fitness,Cricket Bat,1,1299.0,0.1,Net Banking,1169.1,2025-11
+ORD10834,2025-11-13,CUST0062,South,Home & Kitchen,Storage Containers,1,549.0,0.0,Cash on Delivery,549.0,2025-11
+ORD10835,2025-11-13,CUST0368,North,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.15,UPI,1528.3,2025-11
+ORD10836,2025-11-13,CUST0306,North,Home & Kitchen,Mixer Grinder,4,2799.0,0.0,Cash on Delivery,11196.0,2025-11
+ORD10837,2025-11-14,CUST0224,North,Electronics,Smart Watch,1,2999.0,0.0,UPI,2999.0,2025-11
+ORD10838,2025-11-14,CUST0317,South,Books,Novel (Paperback),2,299.0,0.2,Debit Card,478.4,2025-11
+ORD10839,2025-11-15,CUST0309,South,Sports & Fitness,Skipping Rope,5,199.0,0.2,Credit Card,796.0,2025-11
+ORD10840,2025-11-15,CUST0184,West,Beauty & Personal Care,Perfume,2,899.0,0.1,UPI,1618.2,2025-11
+ORD10841,2025-11-15,CUST0017,North,Fashion,Women's Kurti,1,799.0,0.0,Credit Card,799.0,2025-11
+ORD10842,2025-11-15,CUST0233,North,Sports & Fitness,Cricket Bat,1,1299.0,0.0,Debit Card,1299.0,2025-11
+ORD10843,2025-11-15,CUST0372,East,Electronics,Smart Watch,2,2999.0,0.0,Debit Card,5998.0,2025-11
+ORD10844,2025-11-16,CUST0398,South,Home & Kitchen,Bedsheet Set,4,999.0,0.1,UPI,3596.4,2025-11
+ORD10845,2025-11-16,CUST0021,North,Electronics,Wireless Earbuds,2,1499.0,0.2,Debit Card,2398.4,2025-11
+ORD10846,2025-11-16,CUST0373,West,Fashion,Denim Jeans,1,1299.0,0.1,Debit Card,1169.1,2025-11
+ORD10847,2025-11-17,CUST0257,South,Fashion,Leather Wallet,2,699.0,0.2,Credit Card,1118.4,2025-11
+ORD10848,2025-11-18,CUST0172,South,Fashion,Men's Cotton T-Shirt,2,499.0,0.15,Net Banking,848.3,2025-11
+ORD10849,2025-11-18,CUST0087,South,Fashion,Running Shoes,2,1899.0,0.0,Debit Card,3798.0,2025-11
+ORD10850,2025-11-18,CUST0195,North,Home & Kitchen,Mixer Grinder,2,2799.0,0.0,Cash on Delivery,5598.0,2025-11
+ORD10851,2025-11-19,CUST0385,West,Sports & Fitness,Yoga Mat,3,699.0,0.15,UPI,1782.45,2025-11
+ORD10852,2025-11-19,CUST0151,North,Beauty & Personal Care,Hair Dryer,2,1199.0,0.0,UPI,2398.0,2025-11
+ORD10853,2025-11-19,CUST0180,West,Sports & Fitness,Cricket Bat,5,1299.0,0.0,Cash on Delivery,6495.0,2025-11
+ORD10854,2025-11-20,CUST0079,West,Fashion,Men's Cotton T-Shirt,5,499.0,0.0,Credit Card,2495.0,2025-11
+ORD10855,2025-11-20,CUST0145,East,Sports & Fitness,Skipping Rope,2,199.0,0.0,Credit Card,398.0,2025-11
+ORD10856,2025-11-20,CUST0172,West,Electronics,Power Bank 10000mAh,5,899.0,0.1,UPI,4045.5,2025-11
+ORD10857,2025-11-21,CUST0024,West,Electronics,Smart Watch,1,2999.0,0.2,UPI,2399.2,2025-11
+ORD10858,2025-11-21,CUST0190,South,Beauty & Personal Care,Face Wash,1,249.0,0.15,Cash on Delivery,211.65,2025-11
+ORD10859,2025-11-21,CUST0089,North,Fashion,Denim Jeans,1,1299.0,0.0,UPI,1299.0,2025-11
+ORD10860,2025-11-22,CUST0336,South,Electronics,Smart Watch,3,2999.0,0.0,Debit Card,8997.0,2025-11
+ORD10861,2025-11-22,CUST0412,North,Beauty & Personal Care,Hair Dryer,1,1199.0,0.0,UPI,1199.0,2025-11
+ORD10862,2025-11-22,CUST0040,South,Electronics,Power Bank 10000mAh,4,899.0,0.2,Net Banking,2876.8,2025-11
+ORD10863,2025-11-22,CUST0275,North,Electronics,USB-C Charger,1,599.0,0.1,Cash on Delivery,539.1,2025-11
+ORD10864,2025-11-22,CUST0317,West,Home & Kitchen,Storage Containers,2,549.0,0.05,Cash on Delivery,1043.1,2025-11
+ORD10865,2025-11-22,CUST0042,North,Books,Children's Story Book,3,199.0,0.1,Cash on Delivery,537.3,2025-11
+ORD10866,2025-11-22,CUST0404,West,Sports & Fitness,Yoga Mat,4,699.0,0.1,UPI,2516.4,2025-11
+ORD10867,2025-11-22,CUST0373,West,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.15,Debit Card,1528.3,2025-11
+ORD10868,2025-11-23,CUST0256,North,Fashion,Men's Cotton T-Shirt,2,499.0,0.0,UPI,998.0,2025-11
+ORD10869,2025-11-23,CUST0248,North,Sports & Fitness,Yoga Mat,1,699.0,0.1,Debit Card,629.1,2025-11
+ORD10870,2025-11-23,CUST0210,East,Fashion,Men's Cotton T-Shirt,2,499.0,0.1,UPI,898.2,2025-11
+ORD10871,2025-11-23,CUST0145,East,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.15,Credit Card,764.15,2025-11
+ORD10872,2025-11-24,CUST0129,North,Electronics,USB-C Charger,3,599.0,0.0,Debit Card,1797.0,2025-11
+ORD10873,2025-11-24,CUST0113,East,Fashion,Men's Cotton T-Shirt,2,499.0,0.1,Net Banking,898.2,2025-11
+ORD10874,2025-11-24,CUST0015,North,Home & Kitchen,Steel Water Bottle,5,399.0,0.1,Net Banking,1795.5,2025-11
+ORD10875,2025-11-24,CUST0298,East,Sports & Fitness,Skipping Rope,1,199.0,0.1,Net Banking,179.1,2025-11
+ORD10876,2025-11-24,CUST0354,South,Fashion,Leather Wallet,2,699.0,0.0,Credit Card,1398.0,2025-11
+ORD10877,2025-11-25,CUST0391,South,Sports & Fitness,Dumbbell Set,1,1599.0,0.1,Credit Card,1439.1,2025-11
+ORD10878,2025-11-25,CUST0330,South,Sports & Fitness,Yoga Mat,1,699.0,0.15,Cash on Delivery,594.15,2025-11
+ORD10879,2025-11-26,CUST0286,West,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.0,Cash on Delivery,1798.0,2025-11
+ORD10880,2025-11-26,CUST0410,East,Beauty & Personal Care,Hair Dryer,5,1199.0,0.0,UPI,5995.0,2025-11
+ORD10881,2025-11-26,CUST0393,South,Electronics,Wireless Earbuds,1,1499.0,0.15,Net Banking,1274.15,2025-11
+ORD10882,2025-11-26,CUST0364,South,Fashion,Leather Wallet,5,699.0,0.1,Debit Card,3145.5,2025-11
+ORD10883,2025-11-27,CUST0093,South,Electronics,Bluetooth Speaker,4,1999.0,0.1,UPI,7196.4,2025-11
+ORD10884,2025-11-27,CUST0403,South,Books,Python Programming Guide,3,599.0,0.0,Cash on Delivery,1797.0,2025-11
+ORD10885,2025-11-27,CUST0197,East,Sports & Fitness,Dumbbell Set,1,1599.0,0.0,Cash on Delivery,1599.0,2025-11
+ORD10886,2025-11-28,CUST0029,Unknown,Fashion,Men's Cotton T-Shirt,1,499.0,0.15,Cash on Delivery,424.15,2025-11
+ORD10887,2025-11-28,CUST0080,West,Fashion,Running Shoes,1,1899.0,0.05,Credit Card,1804.05,2025-11
+ORD10888,2025-11-28,CUST0344,North,Books,Children's Story Book,4,199.0,0.1,UPI,716.4,2025-11
+ORD10889,2025-12-01,CUST0409,North,Beauty & Personal Care,Trimmer,2,1499.0,0.0,Net Banking,2998.0,2025-12
+ORD10890,2025-12-01,CUST0031,East,Electronics,Smart Watch,3,2999.0,0.0,Cash on Delivery,8997.0,2025-12
+ORD10891,2025-12-02,CUST0145,North,Fashion,Running Shoes,3,1899.0,0.0,Debit Card,5697.0,2025-12
+ORD10892,2025-12-02,CUST0372,South,Fashion,Denim Jeans,5,1299.0,0.1,Cash on Delivery,5845.5,2025-12
+ORD10893,2025-12-02,CUST0333,West,Fashion,Denim Jeans,2,1299.0,0.0,UPI,2598.0,2025-12
+ORD10894,2025-12-03,CUST0336,South,Fashion,Leather Wallet,3,699.0,0.0,UPI,2097.0,2025-12
+ORD10895,2025-12-03,CUST0410,South,Home & Kitchen,Mixer Grinder,2,2799.0,0.15,Credit Card,4758.3,2025-12
+ORD10896,2025-12-03,CUST0058,South,Home & Kitchen,Mixer Grinder,2,2799.0,0.0,UPI,5598.0,2025-12
+ORD10897,2025-12-04,CUST0289,East,Books,Novel (Paperback),1,299.0,0.15,UPI,254.15,2025-12
+ORD10898,2025-12-04,CUST0143,East,Home & Kitchen,Steel Water Bottle,1,399.0,0.0,Debit Card,399.0,2025-12
+ORD10899,2025-12-05,CUST0316,West,Fashion,Men's Cotton T-Shirt,1,499.0,0.05,UPI,474.05,2025-12
+ORD10900,2025-12-05,CUST0150,South,Home & Kitchen,Storage Containers,2,549.0,0.0,Credit Card,1098.0,2025-12
+ORD10901,2025-12-05,CUST0415,North,Home & Kitchen,Steel Water Bottle,4,399.0,0.15,Credit Card,1356.6,2025-12
+ORD10902,2025-12-05,CUST0350,North,Home & Kitchen,Steel Water Bottle,2,399.0,0.0,Credit Card,798.0,2025-12
+ORD10903,2025-12-05,CUST0190,North,Electronics,Power Bank 10000mAh,1,899.0,0.2,Net Banking,719.2,2025-12
+ORD10904,2025-12-06,CUST0263,South,Home & Kitchen,Bedsheet Set,1,999.0,0.0,Net Banking,999.0,2025-12
+ORD10905,2025-12-06,CUST0058,East,Fashion,Men's Cotton T-Shirt,1,499.0,0.2,Net Banking,399.2,2025-12
+ORD10906,2025-12-07,CUST0093,West,Books,Novel (Paperback),3,299.0,0.0,Net Banking,897.0,2025-12
+ORD10907,2025-12-07,CUST0167,East,Fashion,Men's Cotton T-Shirt,2,499.0,0.0,Credit Card,998.0,2025-12
+ORD10908,2025-12-07,CUST0035,North,Electronics,Bluetooth Speaker,1,1999.0,0.0,UPI,1999.0,2025-12
+ORD10909,2025-12-08,CUST0289,North,Electronics,Power Bank 10000mAh,1,899.0,0.2,UPI,719.2,2025-12
+ORD10910,2025-12-08,CUST0047,North,Beauty & Personal Care,Perfume,2,899.0,0.2,UPI,1438.4,2025-12
+ORD10911,2025-12-08,CUST0065,East,Books,Python Programming Guide,1,599.0,0.2,UPI,479.2,2025-12
+ORD10912,2025-12-08,CUST0364,South,Home & Kitchen,Mixer Grinder,4,2799.0,0.1,UPI,10076.4,2025-12
+ORD10913,2025-12-08,CUST0188,West,Beauty & Personal Care,Face Wash,2,249.0,0.05,Cash on Delivery,473.1,2025-12
+ORD10914,2025-12-09,CUST0256,South,Fashion,Denim Jeans,1,1299.0,0.05,UPI,1234.05,2025-12
+ORD10915,2025-12-09,CUST0110,North,Home & Kitchen,Steel Water Bottle,1,399.0,0.05,Cash on Delivery,379.05,2025-12
+ORD10917,2025-12-11,CUST0393,North,Beauty & Personal Care,Perfume,3,899.0,0.0,UPI,2697.0,2025-12
+ORD10918,2025-12-11,CUST0197,South,Beauty & Personal Care,Trimmer,3,1499.0,0.15,Debit Card,3822.45,2025-12
+ORD10919,2025-12-11,CUST0138,South,Sports & Fitness,Football,2,599.0,0.15,Cash on Delivery,1018.3,2025-12
+ORD10920,2025-12-12,CUST0387,South,Home & Kitchen,Non-stick Frying Pan,2,899.0,0.1,Credit Card,1618.2,2025-12
+ORD10921,2025-12-12,CUST0162,West,Sports & Fitness,Yoga Mat,3,699.0,0.0,UPI,2097.0,2025-12
+ORD10922,2025-12-13,CUST0092,South,Fashion,Leather Wallet,1,699.0,0.1,Cash on Delivery,629.1,2025-12
+ORD10923,2025-12-13,CUST0296,West,Home & Kitchen,Steel Water Bottle,2,399.0,0.0,Credit Card,798.0,2025-12
+ORD10924,2025-12-13,CUST0403,South,Sports & Fitness,Football,2,599.0,0.15,Credit Card,1018.3,2025-12
+ORD10925,2025-12-13,CUST0415,South,Electronics,Smart Watch,1,2999.0,0.1,UPI,2699.1,2025-12
+ORD10926,2025-12-13,CUST0270,West,Sports & Fitness,Football,3,599.0,0.0,Cash on Delivery,1797.0,2025-12
+ORD10927,2025-12-14,CUST0016,East,Sports & Fitness,Yoga Mat,2,699.0,0.15,UPI,1188.3,2025-12
+ORD10928,2025-12-14,CUST0157,North,Fashion,Running Shoes,1,1899.0,0.2,UPI,1519.2,2025-12
+ORD10929,2025-12-14,CUST0115,South,Beauty & Personal Care,Hair Dryer,2,1199.0,0.15,UPI,2038.3,2025-12
+ORD10930,2025-12-14,CUST0123,South,Electronics,Power Bank 10000mAh,1,899.0,0.0,Debit Card,899.0,2025-12
+ORD10931,2025-12-14,CUST0212,South,Sports & Fitness,Skipping Rope,4,199.0,0.2,UPI,636.8,2025-12
+ORD10932,2025-12-14,CUST0374,South,Fashion,Denim Jeans,2,1299.0,0.15,Cash on Delivery,2208.3,2025-12
+ORD10933,2025-12-15,CUST0349,South,Electronics,Smart Watch,2,2999.0,0.1,Credit Card,5398.2,2025-12
+ORD10934,2025-12-15,CUST0130,South,Fashion,Men's Cotton T-Shirt,2,499.0,0.1,Cash on Delivery,898.2,2025-12
+ORD10935,2025-12-15,CUST0083,West,Beauty & Personal Care,Face Wash,3,249.0,0.2,Credit Card,597.6,2025-12
+ORD10936,2025-12-15,CUST0200,South,Home & Kitchen,Mixer Grinder,1,2799.0,0.0,Debit Card,2799.0,2025-12
+ORD10937,2025-12-15,CUST0417,North,Fashion,Running Shoes,5,1899.0,0.0,Credit Card,9495.0,2025-12
+ORD10938,2025-12-15,CUST0150,South,Electronics,Wireless Earbuds,1,1499.0,0.0,Credit Card,1499.0,2025-12
+ORD10939,2025-12-15,CUST0283,West,Fashion,Denim Jeans,5,1299.0,0.05,UPI,6170.25,2025-12
+ORD10940,2025-12-16,CUST0332,North,Fashion,Leather Wallet,2,699.0,0.15,Cash on Delivery,1188.3,2025-12
+ORD10941,2025-12-17,CUST0187,East,Sports & Fitness,Skipping Rope,1,199.0,0.2,Debit Card,159.2,2025-12
+ORD10942,2025-12-17,CUST0180,East,Books,Data Science Handbook,1,799.0,0.1,Net Banking,719.1,2025-12
+ORD10943,2025-12-17,CUST0271,North,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.0,UPI,899.0,2025-12
+ORD10944,2025-12-17,CUST0284,South,Beauty & Personal Care,Moisturiser,2,349.0,0.1,Cash on Delivery,628.2,2025-12
+ORD10945,2025-12-17,CUST0243,South,Fashion,Men's Cotton T-Shirt,1,499.0,0.05,Cash on Delivery,474.05,2025-12
+ORD10946,2025-12-18,CUST0294,East,Fashion,Denim Jeans,2,1299.0,0.1,Net Banking,2338.2,2025-12
+ORD10947,2025-12-18,CUST0061,South,Electronics,Bluetooth Speaker,1,1999.0,0.2,Debit Card,1599.2,2025-12
+ORD10948,2025-12-18,CUST0416,North,Home & Kitchen,Steel Water Bottle,4,399.0,0.0,UPI,1596.0,2025-12
+ORD10949,2025-12-18,CUST0219,South,Fashion,Women's Kurti,2,799.0,0.15,Debit Card,1358.3,2025-12
+ORD10950,2025-12-18,CUST0220,West,Books,Children's Story Book,1,199.0,0.0,UPI,199.0,2025-12
+ORD10951,2025-12-19,CUST0168,North,Home & Kitchen,Bedsheet Set,1,999.0,0.0,UPI,999.0,2025-12
+ORD10952,2025-12-19,CUST0186,East,Home & Kitchen,Non-stick Frying Pan,1,899.0,0.0,Credit Card,899.0,2025-12
+ORD10953,2025-12-19,CUST0290,North,Electronics,Wireless Earbuds,1,1499.0,0.05,UPI,1424.05,2025-12
+ORD10954,2025-12-19,CUST0212,West,Beauty & Personal Care,Moisturiser,3,349.0,0.0,Debit Card,1047.0,2025-12
+ORD10955,2025-12-20,CUST0212,South,Electronics,Wireless Earbuds,3,1499.0,0.0,Debit Card,4497.0,2025-12
+ORD10956,2025-12-21,CUST0349,East,Beauty & Personal Care,Trimmer,4,1499.0,0.2,Cash on Delivery,4796.8,2025-12
+ORD10957,2025-12-21,CUST0355,North,Home & Kitchen,Storage Containers,2,549.0,0.15,Cash on Delivery,933.3,2025-12
+ORD10958,2025-12-21,CUST0273,West,Beauty & Personal Care,Moisturiser,3,349.0,0.1,Net Banking,942.3,2025-12
+ORD10959,2025-12-22,CUST0323,North,Books,Novel (Paperback),1,299.0,0.05,UPI,284.05,2025-12
+ORD10960,2025-12-22,CUST0085,West,Electronics,Power Bank 10000mAh,1,899.0,0.1,UPI,809.1,2025-12
+ORD10961,2025-12-22,CUST0298,East,Home & Kitchen,Non-stick Frying Pan,3,899.0,0.1,Cash on Delivery,2427.3,2025-12
+ORD10962,2025-12-22,CUST0309,West,Beauty & Personal Care,Hair Dryer,4,1199.0,0.0,UPI,4796.0,2025-12
+ORD10963,2025-12-22,CUST0079,East,Sports & Fitness,Skipping Rope,4,199.0,0.15,Cash on Delivery,676.6,2025-12
+ORD10964,2025-12-22,CUST0144,Unknown,Fashion,Denim Jeans,3,1299.0,0.0,Debit Card,3897.0,2025-12
+ORD10965,2025-12-23,CUST0219,North,Electronics,USB-C Charger,2,599.0,0.15,Cash on Delivery,1018.3,2025-12
+ORD10966,2025-12-23,CUST0273,East,Home & Kitchen,Bedsheet Set,5,999.0,0.15,Net Banking,4245.75,2025-12
+ORD10967,2025-12-23,CUST0248,South,Books,Exam Preparation Book,3,449.0,0.05,Debit Card,1279.65,2025-12
+ORD10968,2025-12-23,CUST0182,North,Fashion,Men's Cotton T-Shirt,2,499.0,0.2,Cash on Delivery,798.4,2025-12
+ORD10969,2025-12-23,CUST0387,West,Fashion,Men's Cotton T-Shirt,1,499.0,0.2,Credit Card,399.2,2025-12
+ORD10970,2025-12-23,CUST0399,South,Books,Exam Preparation Book,4,449.0,0.0,UPI,1796.0,2025-12
+ORD10971,2025-12-24,CUST0361,West,Electronics,Power Bank 10000mAh,1,899.0,0.0,UPI,899.0,2025-12
+ORD10972,2025-12-24,CUST0179,West,Electronics,USB-C Charger,5,599.0,0.0,Debit Card,2995.0,2025-12
+ORD10973,2025-12-25,CUST0054,West,Books,Data Science Handbook,5,799.0,0.1,Credit Card,3595.5,2025-12
+ORD10974,2025-12-25,CUST0283,South,Books,Novel (Paperback),1,299.0,0.0,UPI,299.0,2025-12
+ORD10975,2025-12-25,CUST0229,South,Books,Data Science Handbook,1,799.0,0.15,Debit Card,679.15,2025-12
+ORD10976,2025-12-26,CUST0149,South,Sports & Fitness,Dumbbell Set,1,1599.0,0.0,Credit Card,1599.0,2025-12
+ORD10977,2025-12-27,CUST0371,South,Electronics,Smart Watch,1,2999.0,0.2,Cash on Delivery,2399.2,2025-12
+ORD10978,2025-12-27,CUST0147,East,Fashion,Leather Wallet,3,699.0,0.1,Credit Card,1887.3,2025-12
+ORD10979,2025-12-27,CUST0419,North,Home & Kitchen,Mixer Grinder,3,2799.0,0.1,Credit Card,7557.3,2025-12
+ORD10980,2025-12-27,CUST0325,South,Beauty & Personal Care,Face Wash,1,249.0,0.1,UPI,224.1,2025-12
+ORD10981,2025-12-27,CUST0367,West,Sports & Fitness,Yoga Mat,1,699.0,0.0,UPI,699.0,2025-12
+ORD10982,2025-12-27,CUST0133,East,Electronics,USB-C Charger,1,599.0,0.15,UPI,509.15,2025-12
+ORD10983,2025-12-28,CUST0069,South,Home & Kitchen,Steel Water Bottle,3,399.0,0.15,Cash on Delivery,1017.45,2025-12
+ORD10984,2025-12-28,CUST0393,West,Fashion,Denim Jeans,3,1299.0,0.1,Cash on Delivery,3507.3,2025-12
+ORD10985,2025-12-28,CUST0238,East,Electronics,Bluetooth Speaker,5,1999.0,0.05,UPI,9495.25,2025-12

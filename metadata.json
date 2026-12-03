@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Sales Performance Analytics Dashboard",
+  "description": "Transforming raw sales data into actionable business insights. Interactive BI dashboard, data cleaning pipeline, validation suite, and automated reporting built from the Averixis Solutions internship analytics project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

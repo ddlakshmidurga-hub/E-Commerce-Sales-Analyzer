@@ -1,0 +1,299 @@
+{
+  "raw_rows": 1000,
+  "raw_cols": 11,
+  "missing_by_column": {
+    "Region": 9,
+    "Quantity": 7,
+    "Unit_Price": 9,
+    "Revenue": 16
+  },
+  "raw_duplicates": 15,
+  "raw_category_labels": 22,
+  "raw_payment_labels": 10,
+  "cleaning_log": [
+    {
+      "step": "Removed exact duplicate rows",
+      "rows_affected": 15
+    },
+    {
+      "step": "Standardised inconsistent category labels",
+      "rows_affected": 32
+    },
+    {
+      "step": "Standardised payment-method labels",
+      "rows_affected": 25
+    },
+    {
+      "step": "Converted DD/MM/YYYY dates to a single date format",
+      "rows_affected": 30
+    },
+    {
+      "step": "Filled missing Region with \"Unknown\"",
+      "rows_affected": 9
+    },
+    {
+      "step": "Filled missing Unit_Price from product list price",
+      "rows_affected": 8
+    },
+    {
+      "step": "Removed rows with missing Quantity",
+      "rows_affected": 6
+    },
+    {
+      "step": "Removed rows with zero or negative Quantity",
+      "rows_affected": 5
+    }
+  ],
+  "clean_rows": 974,
+  "rows_removed": 26,
+  "revenue_stats": {
+    "mean": 2271.41,
+    "median": 1528.3,
+    "mode": 899.0,
+    "mode_count": 18,
+    "min": 159.2,
+    "max": 14995.0,
+    "std": 2208.94
+  },
+  "quantity_stats": {
+    "mean": 2.28,
+    "median": 2.0,
+    "mode": 1.0,
+    "mode_count": 368,
+    "min": 1.0,
+    "max": 5.0,
+    "std": 1.32
+  },
+  "total_revenue": 2212355.1,
+  "total_orders": 974,
+  "total_units": 2220,
+  "unique_customers": 376,
+  "avg_discount_pct": 7.43,
+  "date_min": "2025-01-01",
+  "date_max": "2025-12-28",
+  "by_category": {
+    "Electronics": {
+      "revenue": 714531.45,
+      "orders": 208,
+      "units": 471,
+      "avg_order": 3435.25,
+      "revenue_share_pct": 32.3
+    },
+    "Fashion": {
+      "revenue": 526078.75,
+      "orders": 231,
+      "units": 538,
+      "avg_order": 2277.4,
+      "revenue_share_pct": 23.78
+    },
+    "Home & Kitchen": {
+      "revenue": 384904.0,
+      "orders": 166,
+      "units": 373,
+      "avg_order": 2318.7,
+      "revenue_share_pct": 17.4
+    },
+    "Beauty & Personal Care": {
+      "revenue": 271248.95,
+      "orders": 144,
+      "units": 346,
+      "avg_order": 1883.67,
+      "revenue_share_pct": 12.26
+    },
+    "Sports & Fitness": {
+      "revenue": 218332.35,
+      "orders": 121,
+      "units": 274,
+      "avg_order": 1804.4,
+      "revenue_share_pct": 9.87
+    },
+    "Books": {
+      "revenue": 97259.6,
+      "orders": 104,
+      "units": 218,
+      "avg_order": 935.19,
+      "revenue_share_pct": 4.4
+    }
+  },
+  "by_region": {
+    "East": {
+      "revenue": 411746.4,
+      "orders": 168,
+      "units": 396,
+      "avg_order": 2450.87,
+      "revenue_share_pct": 18.61
+    },
+    "North": {
+      "revenue": 595933.6,
+      "orders": 261,
+      "units": 596,
+      "avg_order": 2283.27,
+      "revenue_share_pct": 26.94
+    },
+    "South": {
+      "revenue": 686890.85,
+      "orders": 303,
+      "units": 691,
+      "avg_order": 2266.97,
+      "revenue_share_pct": 31.05
+    },
+    "Unknown": {
+      "revenue": 10676.1,
+      "orders": 9,
+      "units": 15,
+      "avg_order": 1186.23,
+      "revenue_share_pct": 0.48
+    },
+    "West": {
+      "revenue": 507108.15,
+      "orders": 233,
+      "units": 522,
+      "avg_order": 2176.43,
+      "revenue_share_pct": 22.92
+    }
+  },
+  "by_payment": {
+    "Cash on Delivery": {
+      "revenue": 374246.25,
+      "orders": 175,
+      "units": 407,
+      "avg_order": 2138.55,
+      "revenue_share_pct": 16.92
+    },
+    "Credit Card": {
+      "revenue": 360242.65,
+      "orders": 172,
+      "units": 383,
+      "avg_order": 2094.43,
+      "revenue_share_pct": 16.28
+    },
+    "Debit Card": {
+      "revenue": 320099.5,
+      "orders": 138,
+      "units": 323,
+      "avg_order": 2319.56,
+      "revenue_share_pct": 14.47
+    },
+    "Net Banking": {
+      "revenue": 209559.05,
+      "orders": 98,
+      "units": 219,
+      "avg_order": 2138.36,
+      "revenue_share_pct": 9.47
+    },
+    "UPI": {
+      "revenue": 948207.65,
+      "orders": 391,
+      "units": 888,
+      "avg_order": 2425.08,
+      "revenue_share_pct": 42.86
+    }
+  },
+  "by_month": {
+    "2025-01": {
+      "revenue": 120616.35,
+      "orders": 66,
+      "units": 133,
+      "avg_order": 1827.52,
+      "revenue_share_pct": 5.45
+    },
+    "2025-02": {
+      "revenue": 142531.5,
+      "orders": 60,
+      "units": 155,
+      "avg_order": 2375.52,
+      "revenue_share_pct": 6.44
+    },
+    "2025-03": {
+      "revenue": 205666.35,
+      "orders": 84,
+      "units": 202,
+      "avg_order": 2448.41,
+      "revenue_share_pct": 9.3
+    },
+    "2025-04": {
+      "revenue": 163287.3,
+      "orders": 78,
+      "units": 173,
+      "avg_order": 2093.43,
+      "revenue_share_pct": 7.38
+    },
+    "2025-05": {
+      "revenue": 187788.7,
+      "orders": 84,
+      "units": 188,
+      "avg_order": 2235.58,
+      "revenue_share_pct": 8.49
+    },
+    "2025-06": {
+      "revenue": 189980.7,
+      "orders": 85,
+      "units": 186,
+      "avg_order": 2235.07,
+      "revenue_share_pct": 8.59
+    },
+    "2025-07": {
+      "revenue": 159238.05,
+      "orders": 68,
+      "units": 172,
+      "avg_order": 2341.74,
+      "revenue_share_pct": 7.2
+    },
+    "2025-08": {
+      "revenue": 192042.65,
+      "orders": 73,
+      "units": 166,
+      "avg_order": 2630.72,
+      "revenue_share_pct": 8.68
+    },
+    "2025-09": {
+      "revenue": 214557.65,
+      "orders": 79,
+      "units": 179,
+      "avg_order": 2715.92,
+      "revenue_share_pct": 9.7
+    },
+    "2025-10": {
+      "revenue": 225160.95,
+      "orders": 104,
+      "units": 227,
+      "avg_order": 2165.01,
+      "revenue_share_pct": 10.18
+    },
+    "2025-11": {
+      "revenue": 207676.85,
+      "orders": 97,
+      "units": 228,
+      "avg_order": 2141.0,
+      "revenue_share_pct": 9.39
+    },
+    "2025-12": {
+      "revenue": 203808.05,
+      "orders": 96,
+      "units": 211,
+      "avg_order": 2123.0,
+      "revenue_share_pct": 9.21
+    }
+  },
+  "best_month": "2025-10",
+  "worst_month": "2025-01",
+  "top_category": "Electronics",
+  "bottom_category": "Books",
+  "top_category_by_orders": "Fashion",
+  "top_avg_order_category": "Electronics",
+  "top_region": "South",
+  "top_payment_by_orders": "UPI",
+  "h1_revenue": 1009870.9,
+  "h2_revenue": 1202484.2,
+  "h2_vs_h1_growth_pct": 19.07,
+  "oct_nov_share_pct": 19.56,
+  "top_products": {
+    "Smart Watch": 266761.05,
+    "Mixer Grinder": 201248.1,
+    "Bluetooth Speaker": 181509.2,
+    "Denim Jeans": 175494.9,
+    "Running Shoes": 171384.75
+  },
+  "corr_qty_revenue": 0.579,
+  "corr_discount_qty": -0.027
+}
